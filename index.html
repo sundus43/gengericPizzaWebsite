@@ -1,15 +1,74 @@
 <!DOCTYPE html>
 <html>
+    <head>
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>
+        Demo 2
+      </title>
+      <style>
+        *{
+          margin:0;
+          padding:0;
+          box-sizing: border-box;
+        }
+			body{
+        width: 60vw;
+        height: 100vh;
+        margin: auto;
+        background-color: grey;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+        grid-template-rows: .8fr .2fr 2fr .5fr;
+        grid-gap: .2rem;
+        text-align: center;
+        font-size: 1.5rem;
+        grid-template-areas: 
+               "banner banner banner banner banner"
+                "nav nav1 nav2 nav3 nav4"
+                "sidebar article article article ads"
+                "sidebar footer footer footer footer";
+               
+			   
+      banner{
+            grid-area: banner;
+            background-color: orange;
+          }
+          nav,nav1,nav2,nav3,nav4{
+              grid-area: nav,nav1,nav2,nav3,nav4;
+              background-color: gold;
+          }
+          sidebar{
+          grid-area: sidebar;
+              background-color: yellowgreen;
+          }
+          article{
+          grid-area: article;
+              background-color: slateblue;
+          }
+          ads{
+          grid-area: ads;
+              background-color: hotpink;
+          }
 
-  <head>
-    <style>
-      
-    </style>
-  </head>
+          }
+          footer{
+              grid-area:footer;
+              background-color: rgb(218, 63, 32);
+           }
+		    
+      </style>
+    </head>
 
-  <body>
-      <p>this is a new change</p>
-  </body>
+    <body>
+      <banner>Banner</banner>
+      <nav>Navbar</nav>
+			<nav1>Navbar1</nav1>
+      <nav2>Navbar2</nav2>
+      <nav3>Navbar3</nav3>
+      <nav4>Navbar4</nav4>
+      <sidebar>Sidebar</sidebar>
+      <article>Article</article>
+			<ads>Footer</ads>
+      <footer>Footer</footer>
+    </body>
 </html>
-
-
