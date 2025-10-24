@@ -1,17 +1,17 @@
 <!DOCTYPE html>
 <html>
-    <head>
-      <meta name="viewport" content="width=device-width, initial-scale=1">
-      <title>
-        Demo 2
-      </title>
-      <style>
-        *{
-          margin:0;
-          padding:0;
-          box-sizing: border-box;
-        }
-			body{
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>
+      Demo 2
+    </title>
+    <style>
+      *{
+        margin:0;
+        padding:0;
+        box-sizing: border-box;
+      }
+      body{
         width: 60vw;
         height: 100vh;
         margin: auto;
@@ -23,41 +23,38 @@
         text-align: center;
         font-size: 1.5rem;
         grid-template-areas: 
-               "banner banner banner banner banner"
+                "banner banner banner banner banner"
                 "nav nav1 nav2 nav3 nav4"
                 "sidebar article article article ads"
                 "sidebar footer footer footer footer";
-               
-			   
-      banner{
-            grid-area: banner;
-            background-color: orange;
-          }
-          nav,nav1,nav2,nav3,nav4{
-              grid-area: nav,nav1,nav2,nav3,nav4;
-              background-color: gold;
-          }
-          sidebar{
-          grid-area: sidebar;
-              background-color: yellowgreen;
-          }
-          article{
-          grid-area: article;
-              background-color: slateblue;
-          }
-          ads{
-          grid-area: ads;
-              background-color: hotpink;
-          }
+      }
 
-          }
-          footer{
-              grid-area:footer;
-              background-color: rgb(218, 63, 32);
-           }
-		    
-      </style>
-    </head>
+      banner{
+        grid-area: banner;
+        background-color: orange;
+      }
+      nav,nav1,nav2,nav3,nav4{
+        grid-area: nav,nav1,nav2,nav3,nav4;
+        background-color: gold;
+      }
+      sidebar{
+        grid-area: sidebar;
+        background-color: yellowgreen;
+      }
+      article{
+        grid-area: article;
+        background-color: slateblue;
+      }
+      ads{
+        grid-area: ads;
+        background-color: hotpink;
+      }
+      footer{
+        grid-area:footer;
+        background-color: rgb(218, 63, 32);
+      }
+    </style>
+  </head>
 
     <body>
       <banner>Banner</banner>
