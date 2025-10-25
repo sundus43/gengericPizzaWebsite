@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>
+           Demo 2
+        </title>
+        <style>
+           *
+            {
+                margin:0;
+                padding:0;
+                box-sizing: border-box;
+            }
+			body{
+               
+               width: 60vw;
+               height: 100vh;
+               margin: auto;
+               background-color: white;
+               display: grid;
+               grid-template-columns: 1fr 1fr;
+               grid-template-rows: .6fr .3fr .2fr 1.5fr .2r 1.5fr .2fr;
+               grid-gap: .2rem;
+               text-align: center;
+               font-size: 1.5rem;
+               grid-template-areas: 
+                                    "header header header header header"
+                                    "nav nav nav nav nav"
+                                    "currentprojects currentprojects currentprojects currentprojects currentprojects"
+                                    "project1 project1 project2 project2 project2"
+                                    "pastprojects pastprojects pastprojects pastprojects pastprojects"
+                                    "project3 project3 project4 project4 project4"
+                                    "footer footer footer footer footer";
+        
+           header{
+               grid-area: header;
+               background-color: orangered;
+           }
+           nav, nav1, nav2, nav3, nav4{
+               grid-area: nav, nav1, nav2, nav3, nav4;
+               background-color: gold;
+    
+           }
+           section.currentprojects{
+            grid-area: currentprojects;
+               background-color: slateblue;
+           }
+           section.project1{
+            grid-area: project1;
+               background-color: hotpink;
+           }
+           section.project2{
+            grid-area: project2;
+               background-color: royalblue;
+           }
+
+           section.pastprojects{
+            grid-area: pastprojects;
+                background-color: slateblue
+           }
+
+           section.project3{
+            grid-area: project3;
+               background-color: goldenrod;
+           }
+
+           section.project4{
+            grid-area: project4;
+               background-color: lightcoral;
+           }
+           footer{
+               grid-area:footer;
+               background-color: rgb(218, 63, 32);    
+           }
+        </style>
+    </head>
+    <body>
+            <header>Header</header>
+            <nav>Home</nav>
+            <nav1>Aboutme</nav1>
+            <nav2>Achievements</nav2>
+            <nav3>Projects</nav3>
+            <nav4>Contact</nav4>
+            <section class= "currentprojects">Current Projects</section>
+            <section class="project1">Project1</Section>
+            <section class="project2">Project2</Section>
+            <section class="pastprojects">Past Projects</section>
+            <section class="project3">Project3</Section>
+            <section class="project4">Project4</section>
+            <footer>Footer</footer>        
+        
+    </body>
+</html>
