@@ -46,13 +46,13 @@
       }
 
 
-      banner{
+      header{
         position: sticky;
         grid-area: banner;
         top:0px;
         background-color: orange;
       }
-      nav,nav1,nav2,nav3,nav4{
+      nav, .nav2, .nav3, .nav4, .nav1{
         position: sticky;
         background-color: yellowgreen;
         top: 120px;
@@ -66,36 +66,36 @@
         outline-width: 1px;
         outline-style: none;
       }
-      nav1 { 
+      .nav1 { 
         grid-area: nav1; 
       }
-      nav2 { 
+      .nav2 { 
         grid-area: nav2; 
       }
-      nav3 { 
+      .nav3 { 
         grid-area: nav3; 
       }
-      nav4 { 
+      .nav4 { 
         grid-area: nav4; 
       }
-      aboutMe{
+      article.aboutMe{
         grid-area: aboutMe;
         background-color: yellowgreen;
       }
-      jobs{
+      article.jobs{
         grid-area: jobs;
         background-color: pink;
       }
-      projects{
+      article.projects{
         grid-area: projects;
         background-color: slateblue;
       }
-      schedule{
+      article.schedule{
         grid-area: schedule;
         background-color: purple;
       }
       footer{
-        poisition: sticky;
+        position: sticky;
         grid-area:footer;
         background-color: rgb(218, 63, 32);
       }
@@ -103,16 +103,23 @@
   </head>
 
     <body>
-      <banner>Banner</banner>
+      <header>Banner</header>
+
       <nav>Home</nav>
-			<nav1>About me</nav1>
-      <nav2>Acheivments</nav2>
-      <nav3>Projects</nav3>
-      <nav4>Contact</nav4>
-      <aboutMe>About Me</aboutMe>
-      <jobs>Jobs</jobs>
-      <projects>Projects</projects>
-      <schedule>Schedule</schedule>
+			<nav class = "nav1">About me</nav>
+      <nav class = "nav2">Acheivments</nav>
+      <nav class = "nav3">Projects</nav>
+      <nav class = "nav4">Contact</nav>
+
+      <article class = "aboutMe">About Me
+      </article>
+
+      <article class = "jobs">Jobs</article>
+
+      <article class = "projects">Projects</article>
+
+      <article class = "schedule">Schedule</article>
+      
       <footer>Footer</footer>
     </body>
 
