@@ -17,17 +17,17 @@
         margin: auto;
         background-color: grey;
         display: grid;
-        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
         grid-template-rows: .5fr .2fr 1fr 1fr .2fr ;
         grid-gap: .2rem;
         text-align: center;
         font-size: 1.5rem;
         grid-template-areas: 
-                "banner banner banner banner banner"
-                "nav nav1 nav2 nav3 nav4"
-                "aboutMe aboutMe aboutMe projects projects"
-                "jobs jobs jobs schedule schedule"
-                "footer footer footer footer footer";
+                "banner banner banner banner banner banner banner banner banner banner"
+                "nav nav nav1 nav1 nav2 nav2 nav3 nav3 nav4 nav4"
+                "aboutMe aboutMe aboutMe aboutMe aboutMe projects projects projects projects projects"
+                "jobs jobs jobs jobs jobs jobs jobs schedule schedule schedule"
+                "footer footer footer footer footer footer footer footer footer footer";
       }
 
       banner{
@@ -35,10 +35,24 @@
         background-color: orange;
       }
       nav,nav1,nav2,nav3,nav4{
-        grid-area: nav,nav1,nav2,nav3,nav4;
         background-color: gold;
         min-width: 85px;
         font-size: 14px;
+      }
+      nav{ 
+        grid-area: nav; 
+      }
+      nav1 { 
+        grid-area: nav1; 
+      }
+      nav2 { 
+        grid-area: nav2; 
+      }
+      nav3 { 
+        grid-area: nav3; 
+      }
+      nav4 { 
+        grid-area: nav4; 
       }
       aboutMe{
         grid-area: aboutMe;
