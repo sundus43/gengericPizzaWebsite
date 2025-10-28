@@ -11,36 +11,60 @@
         padding:0;
         box-sizing: border-box;
       }
+
       body{
         width: 80vw;
-        height: 100vh;
+        min-height: 100vh;
         margin: auto;
         background-color: grey;
         display: grid;
         grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
-        grid-template-rows: .5fr .2fr 1fr 1fr .2fr ;
-        grid-gap: .2rem;
+        grid-template-rows: 120px 40px 500px 500px 500px 500px 40px ;
         text-align: center;
         font-size: 1.5rem;
         grid-template-areas: 
-                "banner banner banner banner banner banner banner banner banner banner"
-                "nav nav nav1 nav1 nav2 nav2 nav3 nav3 nav4 nav4"
-                "aboutMe aboutMe aboutMe aboutMe aboutMe projects projects projects projects projects"
-                "jobs jobs jobs jobs jobs jobs jobs schedule schedule schedule"
-                "footer footer footer footer footer footer footer footer footer footer";
+          "banner banner banner banner banner banner banner banner banner banner"
+          "nav nav nav1 nav1 nav2 nav2 nav3 nav3 nav4 nav4"
+          "aboutMe aboutMe aboutMe aboutMe aboutMe aboutMe aboutMe aboutMe aboutMe aboutMe"
+          "jobs jobs jobs jobs jobs jobs jobs jobs jobs jobs"
+          "projects projects projects projects projects projects projects projects projects projects"
+          "schedule schedule schedule  schedule schedule schedule  schedule schedule schedule schedule"
+          "footer footer footer footer footer footer footer footer footer footer";
       }
 
+      @media screen and (min-width: 640px) {
+        body{
+          grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+          grid-template-rows: 120px 40px 1fr 1fr 40px ;
+          grid-template-areas: 
+            "banner banner banner banner banner banner banner banner banner banner"
+            "nav nav nav1 nav1 nav2 nav2 nav3 nav3 nav4 nav4"
+            "aboutMe aboutMe aboutMe aboutMe aboutMe projects projects projects projects projects"
+            "jobs jobs jobs jobs jobs jobs jobs schedule schedule schedule"
+            "footer footer footer footer footer footer footer footer footer footer";
+        }
+      }
+
+
       banner{
+        position: sticky;
         grid-area: banner;
+        top:0px;
         background-color: orange;
       }
       nav,nav1,nav2,nav3,nav4{
-        background-color: gold;
+        position: sticky;
+        background-color: yellowgreen;
+        top: 120px;
         min-width: 85px;
         font-size: 14px;
+        outline: 1px solid black;
       }
       nav{ 
         grid-area: nav; 
+        outline-color: black;
+        outline-width: 1px;
+        outline-style: none;
       }
       nav1 { 
         grid-area: nav1; 
@@ -71,6 +95,7 @@
         background-color: purple;
       }
       footer{
+        poisition: sticky;
         grid-area:footer;
         background-color: rgb(218, 63, 32);
       }
@@ -84,7 +109,7 @@
       <nav2>Acheivments</nav2>
       <nav3>Projects</nav3>
       <nav4>Contact</nav4>
-      <aboutMe>Aboutme</aboutMe>
+      <aboutMe>About Me</aboutMe>
       <jobs>Jobs</jobs>
       <projects>Projects</projects>
       <schedule>Schedule</schedule>
