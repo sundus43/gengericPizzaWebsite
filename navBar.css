@@ -27,8 +27,8 @@ Filename: navBar.css
 	text-align: center;
 	font-size: 1.5rem;
 	grid-template-areas: 
-		"banner banner banner banner banner banner banner banner banner banner"
-		"nav nav nav1 nav1 nav2 nav2 nav3 nav3 nav4 nav4"
+	"banner banner banner banner banner banner banner banner banner banner"
+	"nav nav nav1 nav1 nav2 nav2 nav3 nav3 nav4 nav4"
   }
 
   @media screen and (min-width: 640px) {
@@ -43,11 +43,18 @@ Filename: navBar.css
 
 
 header{
+	grid-area: banner;
+
 	z-index: 10;
 	position: sticky;
-	grid-area: banner;
 	top:0px;
-	background-color: var(--dark-color);
+
+	padding-left: 20px;
+	text-align: left;
+
+	background-image: url(testPicture.jpg);
+	background-size: cover;
+	background-position: center;
 }
 
 header img{
@@ -55,6 +62,7 @@ header img{
 	height: 100%;
 	object-fit: cover;
 }
+
 nav, .nav2, .nav3, .nav4, .nav1{
 	z-index: 10;
 	position: sticky;
@@ -64,6 +72,7 @@ nav, .nav2, .nav3, .nav4, .nav1{
 	font-size: 14px;
 	outline: 1px solid black;
 }
+
 nav{ 
 	grid-area: nav; 
 	outline-color: rgb(20, 20, 20);
