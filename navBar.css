@@ -27,51 +27,60 @@ Filename: navBar.css
 	text-align: center;
 	font-size: 1.5rem;
 	grid-template-areas: 
-	  "banner banner banner banner banner banner banner banner banner banner"
-	  "nav nav nav1 nav1 nav2 nav2 nav3 nav3 nav4 nav4"
+		"banner banner banner banner banner banner banner banner banner banner"
+		"nav nav nav1 nav1 nav2 nav2 nav3 nav3 nav4 nav4"
   }
 
   @media screen and (min-width: 640px) {
 	body{
-	  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
-	  grid-template-rows: 120px 40px;
-	  grid-template-areas: 
+		grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+		grid-template-rows: 120px 40px;
+		grid-template-areas: 
 		"banner banner banner banner banner banner banner banner banner banner"
 		"nav nav nav1 nav1 nav2 nav2 nav3 nav3 nav4 nav4"
 	}
   }
 
 
-  header{
+header{
+	z-index: 10;
 	position: sticky;
 	grid-area: banner;
 	top:0px;
-	background-color: orange;
-  }
-  nav, .nav2, .nav3, .nav4, .nav1{
+	background-color: var(--dark-color);
+}
+
+header img{
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+nav, .nav2, .nav3, .nav4, .nav1{
+	z-index: 10;
 	position: sticky;
-	background-color: yellowgreen;
+	background-color: var(--accent-color);
 	top: 120px;
 	min-width: 85px;
 	font-size: 14px;
 	outline: 1px solid black;
-  }
-  nav{ 
+}
+nav{ 
 	grid-area: nav; 
-	outline-color: black;
+	outline-color: rgb(20, 20, 20);
 	outline-width: 1px;
 	outline-style: none;
-  }
-  .nav1 { 
+	background-color: var(--dark-color);
+}
+.nav1 { 
 	grid-area: nav1; 
-  }
-  .nav2 { 
+}
+.nav2 { 
 	grid-area: nav2; 
-  }
-  .nav3 { 
+}
+.nav3 { 
 	grid-area: nav3; 
-  }
-  .nav4 { 
+}
+.nav4 { 
 	grid-area: nav4; 
-  }
+}
 

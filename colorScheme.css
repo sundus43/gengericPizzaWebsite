@@ -1,0 +1,18 @@
+@charset "utf-8";
+/*
+Style Sheet for color schemes
+Author: Elias Carr
+Date: October 28
+
+Filename: colorScheme.css
+
+*/
+
+
+/* Grid Rows Styles */
+
+:root{
+	--dark-color: rgb(20, 20, 20);
+	--light-color: rgb(36, 36, 36);
+	--accent-color: orange;
+}
