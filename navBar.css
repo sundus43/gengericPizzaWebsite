@@ -1,0 +1,81 @@
+@charset "utf-8";
+/*
+New Perspectives on HTML5 and CSS3, 7th Edition
+Tutorial 3
+Tutorial Case
+
+Style Sheet for Grids used in the Pandaisia Chocolates website
+Author: Elias Carr
+Date:   October 22
+
+Filename: pc_grids.css
+
+*/
+
+
+/* Grid Rows Styles */
+  *{
+	margin:0;
+	padding:0;
+	box-sizing: border-box;
+  }
+
+  body{
+	width: 80vw;
+	min-height: 100vh;
+	margin: auto;
+	background-color: grey;
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+	grid-template-rows: 120px 40px;
+	text-align: center;
+	font-size: 1.5rem;
+	grid-template-areas: 
+	  "banner banner banner banner banner banner banner banner banner banner"
+	  "nav nav nav1 nav1 nav2 nav2 nav3 nav3 nav4 nav4"
+  }
+
+  @media screen and (min-width: 640px) {
+	body{
+	  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+	  grid-template-rows: 120px 40px;
+	  grid-template-areas: 
+		"banner banner banner banner banner banner banner banner banner banner"
+		"nav nav nav1 nav1 nav2 nav2 nav3 nav3 nav4 nav4"
+	}
+  }
+
+
+  header{
+	position: sticky;
+	grid-area: banner;
+	top:0px;
+	background-color: orange;
+  }
+  nav, .nav2, .nav3, .nav4, .nav1{
+	position: sticky;
+	background-color: yellowgreen;
+	top: 120px;
+	min-width: 85px;
+	font-size: 14px;
+	outline: 1px solid black;
+  }
+  nav{ 
+	grid-area: nav; 
+	outline-color: black;
+	outline-width: 1px;
+	outline-style: none;
+  }
+  .nav1 { 
+	grid-area: nav1; 
+  }
+  .nav2 { 
+	grid-area: nav2; 
+  }
+  .nav3 { 
+	grid-area: nav3; 
+  }
+  .nav4 { 
+	grid-area: nav4; 
+  }
+

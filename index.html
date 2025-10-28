@@ -1,127 +1,98 @@
 <!DOCTYPE html>
 <html>
   <head>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1">
+
     <title>
       Demo 2
     </title>
-    <style>
-      *{
-        margin:0;
-        padding:0;
-        box-sizing: border-box;
-      }
 
-      body{
-        width: 80vw;
-        min-height: 100vh;
-        margin: auto;
-        background-color: grey;
-        display: grid;
-        grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
-        grid-template-rows: 120px 40px 500px 500px 500px 500px 40px ;
-        text-align: center;
-        font-size: 1.5rem;
-        grid-template-areas: 
-          "banner banner banner banner banner banner banner banner banner banner"
-          "nav nav nav1 nav1 nav2 nav2 nav3 nav3 nav4 nav4"
-          "aboutMe aboutMe aboutMe aboutMe aboutMe aboutMe aboutMe aboutMe aboutMe aboutMe"
-          "jobs jobs jobs jobs jobs jobs jobs jobs jobs jobs"
-          "projects projects projects projects projects projects projects projects projects projects"
-          "schedule schedule schedule  schedule schedule schedule  schedule schedule schedule schedule"
-          "footer footer footer footer footer footer footer footer footer footer";
-      }
+  <link rel="stylesheet" href="navBar.css">
+  <link rel="stylesheet" href="homeScreen.css">
 
-      @media screen and (min-width: 640px) {
-        body{
-          grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
-          grid-template-rows: 120px 40px 1fr 1fr 40px ;
-          grid-template-areas: 
-            "banner banner banner banner banner banner banner banner banner banner"
-            "nav nav nav1 nav1 nav2 nav2 nav3 nav3 nav4 nav4"
-            "aboutMe aboutMe aboutMe aboutMe aboutMe projects projects projects projects projects"
-            "jobs jobs jobs jobs jobs jobs jobs schedule schedule schedule"
-            "footer footer footer footer footer footer footer footer footer footer";
-        }
-      }
-
-
-      header{
-        position: sticky;
-        grid-area: banner;
-        top:0px;
-        background-color: orange;
-      }
-      nav, .nav2, .nav3, .nav4, .nav1{
-        position: sticky;
-        background-color: yellowgreen;
-        top: 120px;
-        min-width: 85px;
-        font-size: 14px;
-        outline: 1px solid black;
-      }
-      nav{ 
-        grid-area: nav; 
-        outline-color: black;
-        outline-width: 1px;
-        outline-style: none;
-      }
-      .nav1 { 
-        grid-area: nav1; 
-      }
-      .nav2 { 
-        grid-area: nav2; 
-      }
-      .nav3 { 
-        grid-area: nav3; 
-      }
-      .nav4 { 
-        grid-area: nav4; 
-      }
-      article.aboutMe{
-        grid-area: aboutMe;
-        background-color: yellowgreen;
-      }
-      article.jobs{
-        grid-area: jobs;
-        background-color: pink;
-      }
-      article.projects{
-        grid-area: projects;
-        background-color: slateblue;
-      }
-      article.schedule{
-        grid-area: schedule;
-        background-color: purple;
-      }
-      footer{
-        position: sticky;
-        grid-area:footer;
-        background-color: rgb(218, 63, 32);
-      }
-    </style>
   </head>
 
-    <body>
-      <header>Banner</header>
+  <body>
+    <header>Banner</header>
 
-      <nav>Home</nav>
-			<nav class = "nav1">About me</nav>
-      <nav class = "nav2">Acheivments</nav>
-      <nav class = "nav3">Projects</nav>
-      <nav class = "nav4">Contact</nav>
+    <!-- About me bar-->
+    <nav>Home</nav>
+    <nav class = "nav1">About me</nav>
+    <nav class = "nav2">Acheivments</nav>
+    <nav class = "nav3">Projects</nav>
+    <nav class = "nav4">Contact</nav>
 
-      <article class = "aboutMe">About Me
-      </article>
+    <!-- Container for about me tab-->
+    <article class = "aboutMeContainer">
+      <div class = "aboutMe">
+        <img></img>
+        <h1>Hello Im Todd</h1>
+        <p>I am a student at TRU studying computer science. I love to code and make websites. In my free time I like to play video games and hang out with friends.</p>
+        <br>
+        <p>I am a student at TRU studying computer science. I love to code and make websites. In my free time I like to play video games and hang out with friends.</p>
+        <br>
+        <p>I am a student at TRU studying computer science. I love to code and make websites. In my free time I like to play video games and hang out with friends.</p>
+      </div>
+    </article>
 
-      <article class = "jobs">Jobs</article>
+    <!-- Container for project-->
+    <article class = "projectContainer">
 
-      <article class = "projects">Projects</article>
+      <div class = "aboutMe">
+        <img></img>
+        <h1>Hello Im Todd</h1>
+        <p>I am a student at TRU studying computer science. I love to code and make websites. In my free time I like to play video games and hang out with friends.</p>
+        <br>
+        <p>I am a student at TRU studying computer science. I love to code and make websites. In my free time I like to play video games and hang out with friends.</p>
+        <br>
+        <p>I am a student at TRU studying computer science. I love to code and make websites. In my free time I like to play video games and hang out with friends.</p>
+      </div>
 
-      <article class = "schedule">Schedule</article>
-      
-      <footer>Footer</footer>
-    </body>
+    </article>
+
+    <!-- Container for jobs-->
+    <article class = "jobContainer">
+      <h3>Past Work Experience</h3>
+
+      <div class = "job">
+        <img></img>
+        <h1>Job Title</h1>
+        <p>Worked at a coffee shop on mars</p>
+      </div>
+
+    <div class = "job">
+        <img></img>
+        <h1>Job Title</h1>
+        <p>Worked at a coffee shop on mars</p>
+      </div>
+
+    <div class = "job">
+        <img></img>
+        <h1>Job Title</h1>
+        <p>Worked at a coffee shop on mars</p>
+      </div>
+
+    <div class = "job">
+        <img></img>
+        <h1>Job Title</h1>
+        <p>Worked at a coffee shop on mars</p>
+      </div>
+
+    <div class = "job">
+        <img></img>
+        <h1>Job Title</h1>
+        <p>Worked at a coffee shop on mars</p>
+      </div>
+
+    </article>
+
+    <!-- Container for schedule calender-->
+    <article class = "scheduleContainer">Schedule</article>
+    
+    <!-- footer-->
+    <footer>Footer</footer>
+  </body>
 
 
 </html>

@@ -1,0 +1,140 @@
+@charset "utf-8";
+/*
+New Perspectives on HTML5 and CSS3, 7th Edition
+Tutorial 3
+Tutorial Case
+
+Style Sheet for Grids used in the Pandaisia Chocolates website
+Author: Elias Carr
+Date:   October 22
+
+Filename: pc_grids.css
+
+*/
+
+
+/* Grid Rows Styles */
+  *{
+	margin:0;
+	padding:0;
+	box-sizing: border-box;
+  }
+
+  body{
+	width: 80vw;
+	min-height: 100vh;
+	margin: auto;
+	background-color: grey;
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+	grid-template-rows: 120px 40px 500px 500px 500px 500px 40px ;
+	text-align: center;
+	font-size: 1.5rem;
+	grid-template-areas: 
+	  "banner banner banner banner banner banner banner banner banner banner"
+	  "nav nav nav1 nav1 nav2 nav2 nav3 nav3 nav4 nav4"
+	  "aboutMe aboutMe aboutMe aboutMe aboutMe aboutMe aboutMe aboutMe aboutMe aboutMe"
+	  "jobs jobs jobs jobs jobs jobs jobs jobs jobs jobs"
+	  "projects projects projects projects projects projects projects projects projects projects"
+	  "schedule schedule schedule  schedule schedule schedule  schedule schedule schedule schedule"
+	  "footer footer footer footer footer footer footer footer footer footer";
+  }
+
+  @media screen and (min-width: 640px) {
+	body{
+	  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+	  grid-template-rows: 120px 40px 1fr 1fr 40px ;
+	  grid-template-areas: 
+		"banner banner banner banner banner banner banner banner banner banner"
+		"nav nav nav1 nav1 nav2 nav2 nav3 nav3 nav4 nav4"
+		"aboutMe aboutMe aboutMe aboutMe aboutMe projects projects projects projects projects"
+		"jobs jobs jobs jobs jobs jobs jobs schedule schedule schedule"
+		"footer footer footer footer footer footer footer footer footer footer";
+	}
+  }
+
+
+  header{
+	position: sticky;
+	grid-area: banner;
+	top:0px;
+	background-color: orange;
+  }
+  nav, .nav2, .nav3, .nav4, .nav1{
+	position: sticky;
+	background-color: yellowgreen;
+	top: 120px;
+	min-width: 85px;
+	font-size: 14px;
+	outline: 1px solid black;
+  }
+  nav{ 
+	grid-area: nav; 
+	outline-color: black;
+	outline-width: 1px;
+	outline-style: none;
+  }
+  .nav1 { 
+	grid-area: nav1; 
+  }
+  .nav2 { 
+	grid-area: nav2; 
+  }
+  .nav3 { 
+	grid-area: nav3; 
+  }
+  .nav4 { 
+	grid-area: nav4; 
+  }
+  article.aboutMeContainer{
+	grid-area: aboutMe;
+	background-color: yellowgreen;
+  }
+  article.jobContainer{
+	grid-area: jobs;
+	background-color: pink;
+  }
+  article.projectContainer{
+	grid-area: projects;
+	background-color: slateblue;
+  }
+  article.scheduleContainer{
+	grid-area: schedule;
+	background-color: purple;
+  }
+  footer{
+	position: sticky;
+	grid-area:footer;
+	background-color: rgb(218, 63, 32);
+  }
+
+  .aboutMe{
+	background-color: lightblue;
+	margin: 5px;
+	text-align: left;
+	padding: 10px;
+	border: 1px solid black;
+	font-size: 1rem;
+	height: 99%;
+  }
+
+  .projects{
+	background-color: lightblue;
+	margin: 5px;
+	text-align: left;
+	padding: 10px;
+	border: 1px solid black;
+	font-size: 1rem;
+	height: 99%;
+  }
+
+  .job{
+	background-color: lightblue;
+	margin: 5px;
+	text-align: left;
+	padding: 10px;
+	border: 1px solid black;
+	font-size: .5rem;
+	height: 120px;
+  }
+
