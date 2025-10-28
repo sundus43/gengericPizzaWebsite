@@ -1,14 +1,10 @@
 @charset "utf-8";
 /*
-New Perspectives on HTML5 and CSS3, 7th Edition
-Tutorial 3
-Tutorial Case
-
-Style Sheet for Grids used in the Pandaisia Chocolates website
+Style Sheet for home screen
 Author: Elias Carr
-Date:   October 22
+Date: October 28
 
-Filename: pc_grids.css
+Filename: homeScreen.css
 
 */
 
@@ -27,7 +23,7 @@ Filename: pc_grids.css
 	background-color: grey;
 	display: grid;
 	grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
-	grid-template-rows: 120px 40px 500px 500px 500px 500px 40px ;
+	grid-template-rows: 120px 40px 1fr 1fr 1fr 1fr 40px ;
 	text-align: center;
 	font-size: 1.5rem;
 	grid-template-areas: 
@@ -53,39 +49,6 @@ Filename: pc_grids.css
 	}
   }
 
-
-  header{
-	position: sticky;
-	grid-area: banner;
-	top:0px;
-	background-color: orange;
-  }
-  nav, .nav2, .nav3, .nav4, .nav1{
-	position: sticky;
-	background-color: yellowgreen;
-	top: 120px;
-	min-width: 85px;
-	font-size: 14px;
-	outline: 1px solid black;
-  }
-  nav{ 
-	grid-area: nav; 
-	outline-color: black;
-	outline-width: 1px;
-	outline-style: none;
-  }
-  .nav1 { 
-	grid-area: nav1; 
-  }
-  .nav2 { 
-	grid-area: nav2; 
-  }
-  .nav3 { 
-	grid-area: nav3; 
-  }
-  .nav4 { 
-	grid-area: nav4; 
-  }
   article.aboutMeContainer{
 	grid-area: aboutMe;
 	background-color: yellowgreen;
