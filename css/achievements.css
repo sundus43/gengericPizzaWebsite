@@ -1,0 +1,54 @@
+@charset "utf-8";
+
+/*
+Style Sheet for achievement page
+Author: Luke Walsh
+Date: October 29, 2025
+
+Filename: achievements.css
+
+*/
+    
+            main{
+                width: 80vw;
+	            min-height: 100vh;
+	            margin: auto;
+	            display: grid;
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: 1fr 1fr 1fr;
+                grid-template-areas: 
+                    "education educationContent"
+                    "awards awardsContent"
+                    "skills skillsContent"
+                    "footer footer";
+            }
+            .education{
+                grid-area: education;
+                background-color: aqua;
+            }
+            .educationContent{
+                grid-area: educationContent;
+                background-color: brown;
+            }
+            .awards{
+                grid-area: awards;
+                background-color: gray;
+
+            }
+            .awardsContent{
+                grid-area: awardsContent;
+                background-color: forestgreen;
+            }
+            .skills{
+                grid-area: skills;
+                background-color: orange;
+            }
+            .skillsContent{
+                grid-area: skillsContent;
+                background-color: hotpink;
+            }
+            .footer{
+                grid-area: footer;
+                background-color: rgb(3, 84, 3);
+
+            }
