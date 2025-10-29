@@ -32,7 +32,7 @@ Filename: navBar.css
 	grid-template-areas: 
 	"banner banner banner banner banner banner banner banner banner banner"
 	"nav nav nav1 nav1 nav2 nav2 nav3 nav3 nav4 nav4";
-  }
+}
 
 @media screen and (min-width: 640px) {
 	.navBar{
