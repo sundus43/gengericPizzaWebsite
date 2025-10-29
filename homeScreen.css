@@ -16,21 +16,22 @@ Filename: homeScreen.css
 	box-sizing: border-box;
 }
 
-
 body{
 	color: white;
+	background-color: grey;
+}
+
+main{
 	width: 80vw;
 	min-height: 100vh;
 	margin: auto;
 	background-color: var(--dark-color);
 	display: grid;
 	grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
-	grid-template-rows: 120px 40px 1fr 1fr 1fr 1fr 40px ;
+	grid-template-rows: 1fr 1fr 1fr 1fr 40px ;
 	text-align: center;
 	font-size: 1.5rem;
 	grid-template-areas:
-	"banner banner banner banner banner banner banner banner banner banner"
-	"nav nav nav1 nav1 nav2 nav2 nav3 nav3 nav4 nav4"
 	"aboutMe aboutMe aboutMe aboutMe aboutMe aboutMe aboutMe aboutMe aboutMe aboutMe"
 	"jobs jobs jobs jobs jobs jobs jobs jobs jobs jobs"
 	"projects projects projects projects projects projects projects projects projects projects"
@@ -39,17 +40,14 @@ body{
 }
 
 @media screen and (min-width: 640px) {
-body{
-	color: white;
+main{
 	grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
-	grid-template-rows: 120px 40px 1fr 1fr 40px ;
+	grid-template-rows: 1fr 1fr 40px ;
 	grid-template-areas: 
-	"banner banner banner banner banner banner banner banner banner banner"
-	"nav nav nav1 nav1 nav2 nav2 nav3 nav3 nav4 nav4"
 	"aboutMe aboutMe aboutMe aboutMe aboutMe projects projects projects projects projects"
 	"jobs jobs jobs jobs jobs jobs jobs schedule schedule schedule"
 	"footer footer footer footer footer footer footer footer footer footer";
-}
+	}
 }
 
 article.aboutMeContainer{
@@ -94,13 +92,14 @@ footer{
 
 .projectsImage {
 	position: relative;
-	width: 500px;
-	height: 500px;
+	width: 90%;
+	height: 80%;
 	margin: auto;
 }
 
 .projectsImage img {
 	z-index: 1;
+	object-fit: cover;
 	width: 100%;
 	height: 100%;
 	position: absolute;
@@ -134,22 +133,31 @@ footer{
 	height: 120px;
   }
 
-  .schedule{
+.schedule{
 	background-color: var(--light-color);
 	margin: 5px;
 	text-align: center;
-	height: 98%;
-	width: 100%;
+	height: 93.5%;
+	width: 98%;
 	padding: 10px;
 	font-size: .5rem;
   }
 
-  .schedule th{
+.schedule th{
 	min-width: 40px	;
   }
 
-  .work{
+.work{
 	background-color: var(--accent-color);
 	border: 0caps solid var(--light-color);
+}
+
+footer {
+	width: 100%;
+	height: 100%;
+	background-color: var(--light-color);
+	padding: 10px;
+	text-align: center;
+	font-size: .5rem;
 }
 

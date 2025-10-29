@@ -16,42 +16,39 @@ Filename: navBar.css
 	box-sizing: border-box;
 }
 
-body{
+.navBar{
+	position: sticky;
+    top: 0;
+    z-index: 10;
+
+	text-align: center;
+	color: white;
 	width: 80vw;
-	min-height: 100vh;
 	margin: auto;
-	background-color: grey;
+	background-color: var(--dark-color);
 	display: grid;
 	grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
 	grid-template-rows: 120px 40px;
-	text-align: center;
-	font-size: 1.5rem;
 	grid-template-areas: 
 	"banner banner banner banner banner banner banner banner banner banner"
-	"nav nav nav1 nav1 nav2 nav2 nav3 nav3 nav4 nav4"
+	"nav nav nav1 nav1 nav2 nav2 nav3 nav3 nav4 nav4";
   }
 
 @media screen and (min-width: 640px) {
-	body{
+	.navBar{
 		grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
 		grid-template-rows: 120px 40px;
 		grid-template-areas: 
 		"banner banner banner banner banner banner banner banner banner banner"
-		"nav nav nav1 nav1 nav2 nav2 nav3 nav3 nav4 nav4"
+		"nav nav nav1 nav1 nav2 nav2 nav3 nav3 nav4 nav4";
 	}
 }
 
 
 header{
 	grid-area: banner;
-
-	z-index: 10;
-	position: sticky;
-	top:0px;
-
 	padding-left: 20px1;
 	text-align: left;
-
 	background-image: url(testPicture.jpg);
 	background-size: cover;
 	background-position: center;
@@ -64,8 +61,6 @@ header img{
 }
 
 nav, .nav2, .nav3, .nav4, .nav1{
-	z-index: 10;
-	position: sticky;
 	background-color: var(--accent-color);
 	top: 120px;
 	min-width: 85px;
