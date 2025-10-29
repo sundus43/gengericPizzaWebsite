@@ -77,10 +77,6 @@ nav, .nav2, .nav3, .nav4, .nav1{
 
 nav{ 
 	grid-area: nav; 
-	outline-color: rgb(20, 20, 20);
-	outline-width: 1px;
-	outline-style: none;
-	background-color: var(--dark-color);
 }
 .nav1 { 
 	grid-area: nav1; 

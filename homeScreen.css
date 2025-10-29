@@ -50,6 +50,14 @@ main{
 	}
 }
 
+nav{ 
+	grid-area: nav; 
+	outline-color: rgb(20, 20, 20);
+	outline-width: 1px;
+	outline-style: none;
+	background-color: var(--dark-color);
+}
+
 article.aboutMeContainer{
 	grid-area: aboutMe;
 	background-color: var(--dark-color);
