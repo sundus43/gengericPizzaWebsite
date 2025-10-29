@@ -134,3 +134,22 @@ footer{
 	height: 120px;
   }
 
+  .schedule{
+	background-color: var(--light-color);
+	margin: 5px;
+	text-align: center;
+	height: 98%;
+	width: 100%;
+	padding: 10px;
+	font-size: .5rem;
+  }
+
+  .schedule th{
+	min-width: 40px	;
+  }
+
+  .work{
+	background-color: var(--accent-color);
+	border: 0caps solid var(--light-color);
+}
+
