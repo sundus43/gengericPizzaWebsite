@@ -49,7 +49,7 @@ header{
 	grid-area: banner;
 	padding-left: 20px1;
 	text-align: left;
-	background-image: url(testPicture.jpg);
+	background-image: url(/image/testPicture.jpg);
 	background-size: cover;
 	background-position: center;
 }
