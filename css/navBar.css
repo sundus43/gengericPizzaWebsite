@@ -27,27 +27,25 @@ Filename: navBar.css
 	margin: auto;
 	background-color: var(--dark-color);
 	display: grid;
-	grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+	grid-template-columns: 1fr;
 	grid-template-rows: 120px 40px;
 	grid-template-areas: 
-	"banner banner banner banner banner banner banner banner banner banner"
-	"nav nav nav1 nav1 nav2 nav2 nav3 nav3 nav4 nav4";
+	"banner"
+	"navContainer";
 }
 
-@media screen and (min-width: 640px) {
-	.navBar{
-		grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
-		grid-template-rows: 120px 40px;
-		grid-template-areas: 
-		"banner banner banner banner banner banner banner banner banner banner"
-		"nav nav nav1 nav1 nav2 nav2 nav3 nav3 nav4 nav4";
-	}
+.navContainer{
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+	grid-template-rows: 1fr;
+	grid-template-areas: 
+	"nav0 nav1 nav2 nav3 nav4";
 }
 
 
 header{
 	grid-area: banner;
-	padding-left: 20px1;
+	padding-left: 20px;
 	text-align: left;
 	background-image: url(/image/testPicture.jpg);
 	background-size: cover;
@@ -67,7 +65,7 @@ header img{
 	object-fit: cover;
 }
 
-nav, .nav2, .nav3, .nav4, .nav1{
+.nav0, .nav1, .nav2, .nav3, .nav4{
 	background-color: var(--accent-color);
 	top: 120px;
 	min-width: 85px;
@@ -75,19 +73,19 @@ nav, .nav2, .nav3, .nav4, .nav1{
 	outline: 1px solid black;
 }
 
-nav{ 
-	grid-area: nav; 
+.nav0{ 
+	grid-area: nav0; 
 }
-.nav1 { 
+.nav1{
 	grid-area: nav1; 
 }
-.nav2 { 
+.nav2{ 
 	grid-area: nav2; 
 }
-.nav3 { 
+.nav3{ 
 	grid-area: nav3; 
 }
-.nav4 { 
+.nav4{ 
 	grid-area: nav4; 
 }
 
