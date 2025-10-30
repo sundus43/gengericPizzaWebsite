@@ -70,7 +70,6 @@ nav div{
 
 .nav0{ 
 	grid-area: nav0; 
-	
 }
 .nav1{
 	grid-area: nav1; 
@@ -86,6 +85,7 @@ nav div{
 }
 
 .fillSpace{
+	font-size: 1.25rem;
 	color: white;
 	display: block;
 	width: 100%;
