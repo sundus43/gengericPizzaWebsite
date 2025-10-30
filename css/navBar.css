@@ -70,6 +70,7 @@ nav div{
 
 .nav0{ 
 	grid-area: nav0; 
+	
 }
 .nav1{
 	grid-area: nav1; 
@@ -82,5 +83,13 @@ nav div{
 }
 .nav4{ 
 	grid-area: nav4; 
+}
+
+.fillSpace{
+	color: white;
+	display: block;
+	width: 100%;
+	height: 100%;
+	text-decoration: none;
 }
 
