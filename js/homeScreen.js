@@ -1,7 +1,6 @@
 index = 0;
 const elements = document.getElementsByClassName('img');
 const projectImage = document.getElementsByClassName('projectsImage');
-
 const intervalId = setInterval(showImage, 5000);
 
 elements[0].style.opacity = 1;

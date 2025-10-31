@@ -9,57 +9,64 @@ Filename: achievements.css
 
 */
     
-            main{
-                width: 80vw;
-	            min-height: 100vh;
-	            margin: auto;
-	            display: grid;
-                grid-template-columns: 1fr 1fr;
-                grid-template-rows: 1fr 1fr 1fr .2fr;
-                grid-template-areas: 
-                    "education educationContent"
-                    "awards awardsContent"
-                    "skills skillsContent"
-                    "footer footer";
-            }
-            .education{
-                grid-area: education;
-                background-color: aqua;
-            }
-            .educationContent{
-                grid-area: educationContent;
-                background-color: brown;
-            }
-            .awards{
-                grid-area: awards;
-                background-color: gray;
 
-            }
-            .awardsContent{
-                grid-area: awardsContent;
-                background-color: forestgreen;
-            }
-            .skills{
-                grid-area: skills;
-                background-color: orange;
-            }
-            .skillsContent{
-                grid-area: skillsContent;
-                background-color: hotpink;
-            }
-            .footer{
-                grid-area: footer;
-                background-color: rgb(3, 84, 3);
+main{
+    width: 80vw;
+    min-height: 100vh;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr .2fr;
+    grid-template-areas: 
+        "education educationContent"
+        "awards awardsContent"
+        "skills skillsContent"
+        "footer footer";
+}
+.nav2{ 
+	outline-color: rgb(20, 20, 20);
+	outline-width: 1px;
+	outline-style: none;
+	background-color: var(--dark-color);
+}
+.education{
+    grid-area: education;
+    background-color: aqua;
+}
+.educationContent{
+    grid-area: educationContent;
+    background-color: brown;
+}
+.awards{
+    grid-area: awards;
+    background-color: gray;
 
-            }
-            @media screen and (min-width: 640px) {
+}
+.awardsContent{
+    grid-area: awardsContent;
+    background-color: forestgreen;
+}
+.skills{
+    grid-area: skills;
+    background-color: orange;
+}
+.skillsContent{
+    grid-area: skillsContent;
+    background-color: hotpink;
+}
+.footer{
+    grid-area: footer;
+    background-color: rgb(3, 84, 3);
+
+}
+@media screen and (min-width: 640px) {
 main{
 	grid-template-columns: 1fr 1fr;
 	grid-template-rows: 1fr 1fr 1fr .2fr ;
-	grid-template-areas: 
-	                "education educationContent"
-                    "awards awardsContent"
-                    "skills skillsContent"
-                    "footer footer";
+    grid-template-areas: 
+        "education educationContent"
+        "awards awardsContent"
+        "skills skillsContent"
+        "footer footer";
 	}
 }

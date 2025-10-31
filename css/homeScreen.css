@@ -50,6 +50,7 @@ main{
 	}
 }
 
+/*setting highlighted nav element*/
 .nav0{ 
 	outline-color: rgb(20, 20, 20);
 	outline-width: 1px;
@@ -57,28 +58,34 @@ main{
 	background-color: var(--dark-color);
 }
 
+/*setting basic container layouts*/
 article.aboutMeContainer{
 	grid-area: aboutMe;
 	background-color: var(--dark-color);
 }
+
 article.jobContainer{
 	grid-area: jobs;
 	background-color: var(--dark-color);
 }
+
 article.projectContainer{
 	grid-area: projects;
 	background-color: var(--dark-color);
 }
+
 article.scheduleContainer{
 	grid-area: schedule;
 	background-color: var(--dark-color);
 }
+
 footer{
 	position: sticky;
 	grid-area:footer;
 	background-color: var(--dark-color);
-  }
+}
 
+/*setting internal box layout*/
 .aboutMe{
 	background-color: var(--light-color);
 	margin: 5px;
@@ -119,6 +126,7 @@ footer{
 	animation: fadeOut 1s forwards;
 }
 
+/*Fading animation for home screen*/
 @keyframes fadeOut {
   0% {
     opacity: 1; /* Start fully visible */
@@ -136,7 +144,7 @@ footer{
 	padding: 10px;
 	font-size: .5rem;
 	height: 120px;
-  }
+}
 
 .schedule{
 	background-color: var(--light-color);
@@ -146,7 +154,7 @@ footer{
 	width: 98%;
 	padding: 10px;
 	font-size: .5rem;
-  }
+}
 
 .schedule th{
 	min-width: 40px	;
