@@ -16,7 +16,7 @@ Filename: navBar.css
 	box-sizing: border-box;
 }
 
-.navBar{
+.navContainer{
 	position: sticky;
 	top: 0;
 	z-index: 10;
@@ -27,36 +27,10 @@ Filename: navBar.css
 	margin: auto;
 	background-color: var(--dark-color);
 	display: grid;
-	grid-template-columns: 1fr;
-	grid-template-rows: 120px 40px;
-	grid-template-areas: 
-	"banner"
-	"navContainer";
-}
-
-.navContainer{
-	display: grid;
-	grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+	grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
 	grid-template-rows: 1fr;
 	grid-template-areas: 
-	"nav0 nav1 nav2 nav3 nav4";
-}
-
-/*Banner box styles */
-header{
-	grid-area: banner;
-	padding-left: 20px;
-	text-align: left;
-	background-image: url(/image/testPicture.jpg);
-	background-size: cover;
-	background-position: center;
-}
-
-header h1{
-	padding-left: 40px;
-	font-size: 2.5rem;
-	color: white;
-	text-shadow: 2px 2px 4px #000000;
+	"nav0 nav1 nav2 nav3 nav4 nav5 nav6";
 }
 
 /*Navigation box styles */
@@ -82,6 +56,9 @@ nav div{
 }
 .nav4{ 
 	grid-area: nav4; 
+}
+.nav5{ 
+	grid-area: nav5; 
 }
 
 .fillSpace{
