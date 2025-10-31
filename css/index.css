@@ -1,0 +1,103 @@
+@charset "utf-8";
+/*
+Style Sheet for index
+Author: Elias Carr
+Date: October 28
+
+Filename: index.css
+
+*/
+/*Grid setups */
+*{
+    
+	margin:0;
+	padding:0;
+	box-sizing: border-box;
+}
+body{
+	color: white;
+    background-color: var(--dark-color);
+}
+
+main{
+	width: 80vw;
+	margin: auto;
+
+    padding: 30px;
+	display: grid;
+    gap: 30px;
+	grid-template-columns: 1fr;
+	grid-template-rows: 1fr 1fr 1fr;
+	grid-template-areas: 
+	"featureBanner"
+    "bestSellingContainer"
+    "itemContainer";
+}
+
+.featureBanner{
+    background-color: var(--light-color);
+    grid-area: featureBanner;
+}
+
+.bestSellingContainer{
+    grid-area: bestSellingContainer;
+    
+    display: grid;
+    gap: 5px;
+	grid-template-columns: 1fr 1fr 1fr;
+	grid-template-rows: 1fr;
+	grid-template-areas: 
+	"bestSelling0 bestSelling1 bestSelling2";
+}
+
+.bestSellingContainer div{
+    width: 100%;
+    height: 300px;
+}
+
+#bestSelling0{
+    background-color: var(--light-color);
+    grid-area: bestSelling0;
+}
+#bestSelling1{
+    background-color: var(--light-color);
+    grid-area: bestSelling1;
+}
+#bestSelling2{
+    background-color: var(--light-color);
+    grid-area: bestSelling2;
+}
+
+
+.itemContainer{
+    grid-area: itemContainer;
+    
+    display: grid;
+    gap: 5px;
+	grid-template-columns: 1fr 1fr 1fr 1fr;
+	grid-template-rows: 1fr;
+	grid-template-areas: 
+	"item0 item1 item2 item3";
+}
+
+.itemContainer div{
+    width: 100%;
+    height: 300px;
+}
+
+#item0{
+    background-color: var(--light-color);
+    grid-area: item0;
+}
+#item1{
+    background-color: var(--light-color);
+    grid-area: item1;
+}
+#item2{
+    background-color: var(--light-color);
+    grid-area: item2;
+}
+#item3{
+    background-color: var(--light-color);
+    grid-area: item3;
+}

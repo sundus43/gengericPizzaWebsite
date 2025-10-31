@@ -34,7 +34,7 @@ Filename: navBar.css
 }
 
 /*Navigation box styles */
-nav div{
+.navContainer div{
 	background-color: var(--accent-color);
 	top: 120px;
 	min-width: 85px;

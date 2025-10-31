@@ -1,0 +1,62 @@
+@charset "utf-8";
+/*
+Style Sheet for footer
+Author: Elias Carr
+Date: October 28
+
+Filename: footer.css
+
+*/
+
+
+/*Grid setups */
+*{
+	margin:0;
+	padding:0;
+	box-sizing: border-box;
+}
+
+.footerContainer{
+
+	text-align: center;
+	color: white;
+	width: 80vw;
+	margin: auto;
+	background-color: var(--dark-color);
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr 1fr;
+	grid-template-rows: 1fr;
+	grid-template-areas: 
+	"foot0 foot1 foot2 foot3";
+}
+
+/*Navigation box styles */
+footer div{
+	background-color: var(--accent-color);
+	min-width: 85px;
+	height: 120px;
+	font-size: 14px;
+}
+
+.foot0{ 
+	grid-area: foot0; 
+}
+.foot1{
+	grid-area: foot1; 
+}
+.foot2{ 
+	grid-area: foot2; 
+}
+.foot3{ 
+	grid-area: foot3; 
+}
+
+.fillSpace{
+	font-size: 1.25rem;
+	color: white;
+	display: block;
+	width: 100%;
+	height: 100%;
+	text-decoration: none;
+}
+
