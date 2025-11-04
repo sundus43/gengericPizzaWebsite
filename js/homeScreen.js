@@ -3,6 +3,7 @@ const elements = document.getElementsByClassName('img');
 const projectImage = document.getElementsByClassName('projectsImage');
 const intervalId = setInterval(showImage, 5000);
 
+
 elements[0].style.opacity = 1;
 function showImage() {
     currentIndex = imgIndex;
@@ -33,10 +34,6 @@ function spawnItem() {
     newHomeItem.style.margin = '5px 0';
     newHomeItem.style.border = '1px solid #ccc';
 
-    // 4. Append the new element to the target container
-    container.appendChild(newItem);
-
-    target.appendChild(newHomeItem);
+    target[itemIndex].appendChild(newHomeItem);
 }
-
 
