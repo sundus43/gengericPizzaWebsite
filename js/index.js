@@ -7,7 +7,7 @@ fetch("/js/database.json")
   })
   .then(data => {
     let itemIndex = 0;
-    let bestIndex = 0;
+    let dealIndex = 0;
 
     const homeTarget = document.getElementsByClassName('homeItemTarget');
     const bestSellingTarget = document.getElementsByClassName('bestSellingTarget');
@@ -55,14 +55,14 @@ fetch("/js/database.json")
         bottomContainer.style.padding = '5px';
 
         homeTarget[itemIndex].appendChild(newHomeItem);
-        }
+      }
     }
 
-    function bestSellingItem() {
-        for(bestIndex; bestIndex <4; bestIndex++){
-        itemData = data.pizza[bestIndex];
+    function dealBoxItem() {
+        for(dealIndex; dealIndex <3; dealIndex++){
+        itemData = data.dealBox[dealIndex];
 
-        const newBestItem = document.createElement('div');
+        const newDealItem = document.createElement('div');
 
         const topContainer = document.createElement('div');
         const headingBox = document.createElement('h1');
@@ -75,19 +75,19 @@ fetch("/js/database.json")
         priceBox.textContent = itemData.price;
         descriptionBox.textContent = itemData.description;
 
-        newBestItem.appendChild(topContainer);
+        newDealItem.appendChild(topContainer);
         topContainer.appendChild(headingBox);
         topContainer.appendChild(priceBox);
 
-        newBestItem.appendChild(bottomContainer);
+        newDealItem.appendChild(bottomContainer);
         bottomContainer.appendChild(descriptionBox);
 
-        newBestItem.style.backgroundImage = `url('${itemData.imgSource}')`;
-        newBestItem.style.position = 'relative';
-        newBestItem.style.height = '1fr';
-        newBestItem.style.fontSize = '1rem';
-        newBestItem.style.margin = '5px 0';
-        newBestItem.style.border = '1px solid #ccc';
+        newDealItem.style.backgroundImage = `url('${itemData.imgSource}')`;
+        newDealItem.style.position = 'relative';
+        newDealItem.style.height = '1fr';
+        newDealItem.style.fontSize = '1rem';
+        newDealItem.style.margin = '5px 0';
+        newDealItem.style.border = '1px solid #ccc';
 
         topContainer.style.height = '20%';
         topContainer.style.paddingLeft = '5px';
@@ -100,13 +100,13 @@ fetch("/js/database.json")
         bottomContainer.style.left = '0px';
         bottomContainer.style.padding = '5px';
 
-        bestSellingTarget[bestIndex].appendChild(newBestItem);
-        }
+        bestSellingTarget[dealIndex].appendChild(newDealItem);
+      }
     }
 
     spawnHomeItem();
 
-    bestSellingItem();
+    dealBoxItem();
   })
   .catch(error => {
     console.error('Error fetching the JSON data:', error);

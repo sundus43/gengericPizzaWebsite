@@ -1,28 +1,49 @@
 {
     "pizza":[
         {
-            "name" : "pepperoni",
+            "name" : "Pepperoni",
             "price": 15.99,
             "imgSource" : "/image/testPicture.jpg",
             "description" : "Peperoni and cheese on a classic crust"
         },
         {
-            "name" : "meat lovers",
+            "name" : "Meat Lovers",
             "price": 17.99,
             "imgSource" : "/image/testPicture2.jpg",
             "description" : "Seven types of meat on a classic crust"
         },
         {
-            "name" : "hawaian",
+            "name" : "Hawaian",
             "price": 14.99,
             "imgSource" : "/image/testPicture3.jpg",
             "description" : "Ham and cheese with pineapple on a classic crust"
         },
         {
-            "name" : "Golgoroth",
-            "price": 500.99,
+            "name" : "Three Cheese",
+            "price": 15.99,
             "imgSource" : "/image/testPicture4.jpeg",
-            "description" : "Fear won't save you"
+            "description" : "Havarti, chedder and swiss cheese on a classic crust"
+        }
+    ],
+
+    "dealBox":[
+        {
+            "name" : "Medium Meal Deal",
+            "price": 22.99,
+            "imgSource" : "/image/testPicture.jpg",
+            "description" : "Two medium pizzas of your choice, with a side of crazy bread."
+        },
+        {
+            "name" : "Mega Combo Pack",
+            "price": 35.59,
+            "imgSource" : "/image/testPicture2.jpg",
+            "description" : "Pepperoni, Three Cheese, and Hawaian pizzas."
+        },
+        {
+            "name" : "Pizza Combo",
+            "price": 14.99,
+            "imgSource" : "/image/testPicture3.jpg",
+            "description" : "One medium pizza of your choice, a drink and crazy bread"
         }
     ],
 
