@@ -2,7 +2,7 @@
 /*
 Style Sheet for color schemes
 Author: Luke Walsh
-Date: October 28
+Date: Nov 3rd, 2025
 
 Filename: itemContainers.css
 
@@ -16,38 +16,12 @@ Filename: itemContainers.css
     text-align: center;
 }
           
-.item0{
+.item{
     float: left;
-    width: 23%;
+    width: 24%;
     height: 200px;
-    margin: 1%;
+    margin: 0.5%;
     border-radius: 10px;
     background-color: rebeccapurple;
 }
 
-.item1{
-    float: left;
-    width: 23%;
-    height: 200px;
-    margin: 1%;
-    border-radius: 10px;
-    background-color: wheat;
-}
-          
-.item2{
-    float: left;
-    width: 23%;
-    height: 200px;
-    margin: 1%;
-    border-radius: 10px;
-    background-color: lawngreen;
-}
-          
-.item3{
-    float: left;
-    width: 23%;
-    height: 200px;
-    margin: 1%;
-    border-radius: 10px;
-    background-color: blue;
-}
