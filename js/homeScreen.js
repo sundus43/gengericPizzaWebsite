@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
         {
         const newHomeItem = document.createElement('div');
         newHomeItem.textContent = 'A new item has spawned!';
-        newHomeItem.style.backgroundImage = ;
+        newHomeItem.style.backgroundImage = "/image/testPicture.jpg";
         newHomeItem.style.padding = '5px';
         newHomeItem.style.margin = '5px 0';
         newHomeItem.style.border = '1px solid #ccc';
