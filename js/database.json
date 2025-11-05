@@ -1,26 +1,58 @@
-[
-    {
-        "name" : "pepperoni",
-        "price": 15.99,
-        "imgSource" : "/image/testPicture.jpg",
-        "description" : "Peperoni and cheese on a classic crust"
-    },
-    {
-        "name" : "meat lovers",
-        "price": 17.99,
-        "imgSource" : "/image/testPicture2.jpg",
-        "description" : "Seven types of meat on a classic crust"
-    },
-    {
-        "name" : "hawaian",
-        "price": 14.99,
-        "imgSource" : "/image/testPicture3.jpg",
-        "description" : "Ham and cheese with pineapple on a classic crust"
-    },
-    {
-        "name" : "Golgoroth",
-        "price": 500.99,
-        "imgSource" : "/image/testPicture4.jpeg",
-        "description" : "Fear won't save you"
-    }
-]
+{
+    "pizza":[
+        {
+            "name" : "pepperoni",
+            "price": 15.99,
+            "imgSource" : "/image/testPicture.jpg",
+            "description" : "Peperoni and cheese on a classic crust"
+        },
+        {
+            "name" : "meat lovers",
+            "price": 17.99,
+            "imgSource" : "/image/testPicture2.jpg",
+            "description" : "Seven types of meat on a classic crust"
+        },
+        {
+            "name" : "hawaian",
+            "price": 14.99,
+            "imgSource" : "/image/testPicture3.jpg",
+            "description" : "Ham and cheese with pineapple on a classic crust"
+        },
+        {
+            "name" : "Golgoroth",
+            "price": 500.99,
+            "imgSource" : "/image/testPicture4.jpeg",
+            "description" : "Fear won't save you"
+        }
+    ],
+
+    "drink":[
+        {
+            "name" : "pepperoni",
+            "price": 15.99,
+            "imgSource" : "/image/testPicture.jpg",
+            "description" : "Peperoni and cheese on a classic crust"
+        },
+        {
+            "name" : "meat lovers",
+            "price": 17.99,
+            "imgSource" : "/image/testPicture2.jpg",
+            "description" : "Seven types of meat on a classic crust"
+        },
+        {
+            "name" : "hawaian",
+            "price": 14.99,
+            "imgSource" : "/image/testPicture3.jpg",
+            "description" : "Ham and cheese with pineapple on a classic crust"
+        },
+        {
+            "name" : "Golgoroth",
+            "price": 500.99,
+            "imgSource" : "/image/testPicture4.jpeg",
+            "description" : "Fear won't save you"
+        }
+    ]
+
+}
+
+

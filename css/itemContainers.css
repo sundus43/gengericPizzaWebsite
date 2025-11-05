@@ -7,6 +7,10 @@ Date: Nov 3rd, 2025
 Filename: itemContainers.css
 
 */
+body{
+    color: white;
+    background-color: var(--dark-color);
+}
 
 .itemContainer{
     width: 80vw;
