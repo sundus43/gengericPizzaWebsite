@@ -7,12 +7,14 @@ Date: November 5th, 2025
 Filename: cart.css
 
 */
-body {
+        body {
+            background-color: var(--dark-color);
+            color: white; 
             display: grid;
-                grid-template-rows: auto 1fr auto; 
-                min-height: 100vh; 
-                margin: 0;
-            }
+            grid-template-rows: auto 1fr auto; 
+            min-height: 100vh; 
+            margin: 0;
+        }
 
             nav { grid-row: 1; }
 
@@ -79,7 +81,8 @@ body {
 
             /* Total */
             .cart-total {
-                background-color: #e6e6e6; 
+                background-color: #e6e6e6;
+                color: black; 
                 padding: 15px;
                 font-weight: bold;
                 border-top: 1px solid black; 
@@ -98,6 +101,7 @@ body {
             /* Advertisement */
             .advertisement {
                 background-color: #f0f8ff;
+                color: black;
                 display: grid;
                 place-items: center;
                 padding: 15px;
