@@ -35,7 +35,7 @@ main{
 }
 
 .featureBanner{
-    background-color: var(--light-color);
+    background-image: url("/image/pizzaPromotional.jpg");
     grid-area: featureBanner;
 }
 
@@ -83,6 +83,7 @@ main{
 .itemContainer div{
     width: 100%;
     height: 300px;
+    border-radius: 10px;
 }
 
 #item0{
