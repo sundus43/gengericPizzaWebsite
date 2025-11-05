@@ -1,0 +1,8 @@
+[
+    {
+        "name" : "pepperoni",
+        "price": 15.99,
+        "imgSource" : "/image/testPicture.jpg",
+        "description" : "Peperoni and cheese on a classic crust"
+    }
+]
