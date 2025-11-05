@@ -41,7 +41,7 @@
         },
         {
             "name" : "Pizza Combo",
-            "price": 14.99,
+            "price": 18.99,
             "imgSource" : "/image/testPicture3.jpg",
             "description" : "One medium pizza of your choice, a drink and crazy bread"
         }
