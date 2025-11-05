@@ -21,6 +21,7 @@ Filename: itemContainers.css
     width: 23%;
     height: 200px;
     margin: 1%;
+    border-radius: 10px;
     background-color: rebeccapurple;
 }
 
@@ -29,6 +30,7 @@ Filename: itemContainers.css
     width: 23%;
     height: 200px;
     margin: 1%;
+    border-radius: 10px;
     background-color: wheat;
 }
           
@@ -37,6 +39,7 @@ Filename: itemContainers.css
     width: 23%;
     height: 200px;
     margin: 1%;
+    border-radius: 10px;
     background-color: lawngreen;
 }
           
@@ -45,5 +48,6 @@ Filename: itemContainers.css
     width: 23%;
     height: 200px;
     margin: 1%;
+    border-radius: 10px;
     background-color: blue;
 }
