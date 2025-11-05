@@ -13,8 +13,8 @@ fetch("/js/database.json")
 
 
     function spawnItem() {
-        for(itemIndex; itemIndex <16; itemIndex++){
-        itemData = data[itemIndex];
+        for(itemIndex; itemIndex <4; itemIndex++){
+        itemData = data.pizza[itemIndex];
 
         const newItem = document.createElement('div');
 
@@ -38,7 +38,7 @@ fetch("/js/database.json")
 
         newItem.style.backgroundImage = `url('${itemData.imgSource}')`;
         newItem.style.position = 'relative';
-        newItem.style.height = '1fr';
+        newItem.style.minHeight = '300px';
         newItem.style.fontSize = '1rem';
         newItem.style.margin = '5px 0';
         newItem.style.border = '1px solid #ccc';
@@ -54,7 +54,7 @@ fetch("/js/database.json")
         bottomContainer.style.left = '0px';
         bottomContainer.style.padding = '5px';
 
-        itemTarget[itemIndex].appendChild(newHomeItem);
+        itemTarget[itemIndex].appendChild(newItem);
         }
         }
         spawnItem();
