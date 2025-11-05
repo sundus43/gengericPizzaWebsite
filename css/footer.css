@@ -21,6 +21,7 @@ Filename: footer.css
 	text-align: center;
 	color: white;
 	width: 80vw;
+	height: 100px;
 	margin: auto;
 	background-color: var(--dark-color);
 	display: grid;
@@ -31,10 +32,9 @@ Filename: footer.css
 }
 
 /*Navigation box styles */
-footer div{
+footer a{
 	background-color: var(--accent-color);
 	min-width: 85px;
-	height: 120px;
 	font-size: 14px;
 }
 

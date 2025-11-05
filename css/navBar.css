@@ -34,10 +34,11 @@ Filename: navBar.css
 }
 
 /*Navigation box styles */
-.navContainer div{
+.navContainer a{
 	background-color: var(--accent-color);
 	top: 120px;
 	min-width: 85px;
+	min-height: 30px;
 	font-size: 14px;
 	outline: 1px solid black;
 }
