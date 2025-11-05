@@ -1,0 +1,121 @@
+@charset "utf-8";
+/*
+Style Sheet for cart page
+Author: Sundus Kalyar
+Date: November 5th, 2025
+
+Filename: cart.css
+
+*/
+body {
+            display: grid;
+                grid-template-rows: auto 1fr auto; 
+                min-height: 100vh; 
+                margin: 0;
+            }
+
+            nav { grid-row: 1; }
+
+            footer { grid-row: 3; }
+
+            /* MAIN GRID: Two columns (Left Panel | Right Panel) */
+            main {
+                grid-row: 2;
+                display: grid;
+                grid-template-columns: 2fr 1fr; 
+                gap: 1.5rem; 
+                padding: 20px;
+                max-width: 80vw; 
+                margin: auto;
+                width: 100%; 
+            }
+
+            /* Left column: Cart Items and total */
+            .left-cart-panel {
+                display: grid;
+                grid-template-columns: 1fr;
+                grid-template-rows: 1fr auto; 
+                border: 1px solid lightgray; 
+            }
+
+            /* Container for cart items */
+            .cart-items-container {
+                display: grid;
+                grid-template-columns: 1fr; 
+                grid-auto-rows: min-content; 
+                gap: 10px;
+                padding: 15px;
+            }
+
+            /* Individual cart item layout (Image + Details) */
+            .cart-item {
+                display: grid;
+                grid-template-columns: 1fr 4fr; 
+                gap: 10px;
+                padding: 10px;
+                border: 1px dashed #ccc;
+            }
+
+            /* Item details container */
+            .item-details {
+                display: grid;
+                grid-template-rows: 3fr 3fr 3fr; /* Rows for Name, Price, Subtotal */
+                justify-items: start;
+            }
+            
+            .item-image {
+                display: grid;
+                place-items: center;
+                border: 1px solid #ccc;
+                overflow: hidden;
+            }
+
+            .cart-item-img {
+                width: 100%; 
+                height: 100%; 
+                object-fit: cover; 
+                display: block; 
+            }
+
+            /* Total */
+            .cart-total {
+                background-color: #e6e6e6; 
+                padding: 15px;
+                font-weight: bold;
+                border-top: 1px solid black; 
+                text-align: center;
+            }
+            
+            /* Right column: Advertisement and Pay */
+            .right-ad-panel {
+                display: grid;
+                grid-template-columns: 1fr;
+                grid-template-rows: 1fr auto; 
+                gap: 10px;
+                border: 1px solid lightgray; 
+            }
+
+            /* Advertisement */
+            .advertisement {
+                background-color: #f0f8ff;
+                display: grid;
+                place-items: center;
+                padding: 15px;
+            }
+
+            /* Pay Button */
+            .cart-pay {
+                background-color: #4CAF50;
+                color: white;
+                padding: 15px;
+                cursor: pointer;
+                font-weight: bold;
+                text-align: center;
+            }
+
+            @media only screen and (max-width: 640px) {
+                main {
+                    grid-template-columns: 1fr; 
+                    grid-template-rows: auto auto;
+                }
+            }
