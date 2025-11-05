@@ -14,7 +14,7 @@ fetch("/js/database.json")
 
     function spawnHomeItem() {
         for(itemIndex; itemIndex <4; itemIndex++){
-        itemData = data[itemIndex];
+        itemData = data.pizza[itemIndex];
 
         const newHomeItem = document.createElement('div');
 
@@ -60,7 +60,7 @@ fetch("/js/database.json")
 
     function bestSellingItem() {
         for(bestIndex; bestIndex <4; bestIndex++){
-        itemData = data[bestIndex];
+        itemData = data.pizza[bestIndex];
 
         const newBestItem = document.createElement('div');
 
