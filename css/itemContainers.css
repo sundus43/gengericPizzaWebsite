@@ -1,0 +1,49 @@
+@charset "utf-8";
+/*
+Style Sheet for color schemes
+Author: Luke Walsh
+Date: October 28
+
+Filename: itemContainers.css
+
+*/
+
+.itemContainer{
+    width: 80vw;
+    margin: auto;
+    padding-top: 10px;
+	box-sizing: border-box;
+    text-align: center;
+}
+          
+.item0{
+    float: left;
+    width: 23%;
+    height: 200px;
+    margin: 1%;
+    background-color: rebeccapurple;
+}
+
+.item1{
+    float: left;
+    width: 23%;
+    height: 200px;
+    margin: 1%;
+    background-color: wheat;
+}
+          
+.item2{
+    float: left;
+    width: 23%;
+    height: 200px;
+    margin: 1%;
+    background-color: lawngreen;
+}
+          
+.item3{
+    float: left;
+    width: 23%;
+    height: 200px;
+    margin: 1%;
+    background-color: blue;
+}
