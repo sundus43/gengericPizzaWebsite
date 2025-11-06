@@ -6,9 +6,8 @@ Date: November 5th, 2025
 Filename: cart.js
 Description: This script manages the shopping cart functionality including rendering cart items,
              calculating totals, and handling quantity changes.
-
+             
 */
-
 //  product database (simulating a database.json file)
 const PRODUCT_DATABASE = {
     "pizza": [
