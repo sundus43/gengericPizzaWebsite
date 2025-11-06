@@ -23,7 +23,6 @@ const initialCartState = [
 
 
 // helper function to find product details from database
-
 function findProductDetails(item) {
     const categoryArray = PRODUCT_DATABASE[item.category];
     if (!categoryArray) return null;
@@ -37,8 +36,7 @@ function findProductDetails(item) {
 }
 
 
-// calculation funcation (called on page load and input change)
-
+// calculation function (called on page load and input change)
 function updateCart() {
     let grandTotal = 0;
     const cartItems = document.querySelectorAll('.cart-item');

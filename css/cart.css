@@ -33,7 +33,7 @@ Filename: cart.css
             }
 
             /* Left column: Cart Items and total */
-            .left-cart-panel {
+            .left-cart-column {
                 display: grid;
                 grid-template-columns: 1fr;
                 grid-template-rows: 1fr auto; 
@@ -61,8 +61,15 @@ Filename: cart.css
             /* Item details container */
             .item-details {
                 display: grid;
-                grid-template-rows: 3fr 3fr 3fr; /* Rows for Name, Price, Subtotal */
+                /* This needs 4 rows to fit the quantity field */
+                grid-template-rows: repeat(4, 1fr); 
                 justify-items: start;
+            }
+
+            /* 2. Define the width of the quantity input field itself */
+            .item-quantity input {
+                width: 40px; 
+                text-align: center;
             }
             
             .item-image {
@@ -90,7 +97,7 @@ Filename: cart.css
             }
             
             /* Right column: Advertisement and Pay */
-            .right-ad-panel {
+            .right-ad-column {
                 display: grid;
                 grid-template-columns: 1fr;
                 grid-template-rows: 1fr auto; 
