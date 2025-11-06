@@ -1,10 +1,46 @@
 {
     "pizza":[
         {
-            "name" : "Pepperoni",
+            "name" : "1",
             "price": 15.99,
             "imgSource" : "/image/testPicture.jpg",
             "description" : "Peperoni and cheese on a classic crust"
+        },
+        {
+            "name" : "2",
+            "price": 17.99,
+            "imgSource" : "/image/testPicture2.jpg",
+            "description" : "Seven types of meat on a classic crust"
+        },
+        {
+            "name" : "3",
+            "price": 14.99,
+            "imgSource" : "/image/testPicture3.jpg",
+            "description" : "Ham and cheese with pineapple on a classic crust"
+        },
+        {
+            "name" : "4",
+            "price": 15.99,
+            "imgSource" : "/image/testPicture4.jpeg",
+            "description" : "Havarti, chedder and swiss cheese on a classic crust"
+        },
+        {
+            "name" : "5",
+            "price": 17.99,
+            "imgSource" : "/image/testPicture2.jpg",
+            "description" : "Seven types of meat on a classic crust"
+        },
+        {
+            "name" : "6",
+            "price": 14.99,
+            "imgSource" : "/image/testPicture3.jpg",
+            "description" : "Ham and cheese with pineapple on a classic crust"
+        },
+        {
+            "name" : "7",
+            "price": 15.99,
+            "imgSource" : "/image/testPicture4.jpeg",
+            "description" : "Havarti, chedder and swiss cheese on a classic crust"
         },
         {
             "name" : "Meat Lovers",
