@@ -71,6 +71,8 @@ fetch("/js/database.json")
           spawnItem(data.side);
         } else if(currentPage == 'desserts.html'){
           spawnItem(data.dessert);
+        } else {
+          console.log("womp womp yn")
         }
 
     })
