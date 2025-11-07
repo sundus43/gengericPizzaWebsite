@@ -121,7 +121,7 @@
 
     "drink":[
         {
-            "name" : "Cola",
+            "name" : "BIG Cola",
             "price": 2.99,
             "imgSource" : "/image/testPicture.jpg",
             "description" : "Classic offbrand Coca-Cola "
