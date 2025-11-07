@@ -12,9 +12,9 @@ fetch("/js/database.json")
     const itemTarget = document.getElementsByClassName('item');
 
 
-    function spawnItem() {
+    function spawnItem(database) {
         for(itemIndex; itemIndex <16; itemIndex++){
-        itemData = data.pizza[itemIndex];
+        itemData = database[itemIndex];
 
         const newItem = document.createElement('div');
 
@@ -58,11 +58,31 @@ fetch("/js/database.json")
         itemTarget[itemIndex].appendChild(newItem);
         }
         }
-        spawnItem();
+        const currentPage = trackCurrentPage();
+        if(currentPage == 'pizza.html'){
+        spawnItem(data.pizza);
+        } else if(currentPage == 'drinks.html'){
+          spawnItem(data.drink)
+        } 
+
     })
+    
+    function trackCurrentPage() {
+    //grabs filepath user is currrently viewing
+    const currentPath = window.location.pathname;
+
+    //cleans up filepath and returns it
+    let pageName = currentPath.substring(currentPath.lastIndexOf('/') + 1);
+    return pageName;
+}
+
+    const currentPage = trackCurrentPage()
+
+
     .catch(error => {
     console.error('Error fetching the JSON data:', error);
   });
+
 
     
 
