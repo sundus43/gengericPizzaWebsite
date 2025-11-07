@@ -13,7 +13,7 @@ fetch("/js/database.json")
 
 
     function spawnItem() {
-        for(itemIndex; itemIndex <4; itemIndex++){
+        for(itemIndex; itemIndex <16; itemIndex++){
         itemData = data.pizza[itemIndex];
 
         const newItem = document.createElement('div');
@@ -52,6 +52,7 @@ fetch("/js/database.json")
         bottomContainer.style.position = 'absolute';
         bottomContainer.style.bottom = '0px';
         bottomContainer.style.left = '0px';
+        bottomContainer.style.minWidth = '100%';
         bottomContainer.style.padding = '5px';
 
         itemTarget[itemIndex].appendChild(newItem);
