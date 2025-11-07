@@ -121,28 +121,100 @@
 
     "drink":[
         {
-            "name" : "pepperoni",
-            "price": 15.99,
+            "name" : "Cola",
+            "price": 2.99,
             "imgSource" : "/image/testPicture.jpg",
-            "description" : "Peperoni and cheese on a classic crust"
+            "description" : "Classic offbrand Coca-Cola "
         },
         {
-            "name" : "meat lovers",
-            "price": 17.99,
+            "name" : "Bepsi",
+            "price": 2.99,
             "imgSource" : "/image/testPicture2.jpg",
-            "description" : "Seven types of meat on a classic crust"
+            "description" : "Classic offbrand Pepsi"
         },
         {
-            "name" : "hawaian",
-            "price": 14.99,
+            "name" : "Diet Sprite",
+            "price": 2.99,
             "imgSource" : "/image/testPicture3.jpg",
-            "description" : "Ham and cheese with pineapple on a classic crust"
+            "description" : "Zero Calorie Sprite"
         },
         {
-            "name" : "Golgoroth",
-            "price": 500.99,
+            "name" : "Mr. Pibb",
+            "price": 2.99,
             "imgSource" : "/image/testPicture4.jpeg",
-            "description" : "Fear won't save you"
+            "description" : "The better version of Dr. Pepper"
+        },
+        {
+            "name" : "Dr. Thunder",
+            "price": 1.99,
+            "imgSource" : "/image/testPicture.jpg",
+            "description" : "The worse version of Mr. Pibb"
+        },
+        {
+            "name" : "7 Up",
+            "price": 7.83,
+            "imgSource" : "/image/testPicture2.jpg",
+            "description" : "Classic grandparent's fridge find"
+        },
+        {
+            "name" : "Sprint",
+            "price": 2.99,
+            "imgSource" : "/image/testPicture3.jpg",
+            "description" : "Will have you sprinting around the room"
+        },
+        {
+            "name" : "Cherry Cola",
+            "price": 3.99,
+            "imgSource" : "/image/testPicture4.jpeg",
+            "description" : "Classic cola with a cherry twist"
+        },
+        {
+            "name" : "Fountain Mist",
+            "price": 1.99,
+            "imgSource" : "/image/testPicture.jpg",
+            "description" : "Ripoff Mountain Dew never tasted so good"
+        },
+        {
+            "name" : "Mountain Lightning",
+            "price": 1.99,
+            "imgSource" : "/image/testPicture2.jpg",
+            "description" : "Walmart brand Mountain Dew"
+        },
+        {
+            "name" : "Hillbilly Holler",
+            "price": 1.99,
+            "imgSource" : "/image/testPicture3.jpg",
+            "description" : "Yes this is a real soda brand"
+        },
+        {
+            "name" : "Dr. Dynamite",
+            "price": 1.99,
+            "imgSource" : "/image/testPicture4.jpeg",
+            "description" : "Even worse version of Dr. Pibb"
+        },
+        {
+            "name" : "Orange Crush",
+            "price": 2.99,
+            "imgSource" : "/image/testPicture.jpg",
+            "description" : "So sweet it makes your teeth hurt, yet so good you keep on drinking"
+        },
+        {
+            "name" : "Cream Soda",
+            "price": 2.99,
+            "imgSource" : "/image/testPicture2.jpg",
+            "description" : "The best of the Crush soda lineup"
+        },
+        {
+            "name" : "Purple Drank",
+            "price": 199.99,
+            "imgSource" : "/image/testPicture3.jpg",
+            "description" : "You know what this is"
+        },
+        {
+            "name" : "Purple Drank + Extra Purple",
+            "price": 399.99,
+            "imgSource" : "/image/testPicture4.jpeg",
+            "description" : "For all my party rockers out there"
         }
     ],
 
@@ -170,10 +242,154 @@
             "price": 500.99,
             "imgSource" : "/image/testPicture4.jpeg",
             "description" : "Fear won't save you"
+        },
+        {
+            "name" : "pepperoni",
+            "price": 15.99,
+            "imgSource" : "/image/testPicture.jpg",
+            "description" : "Peperoni and cheese on a classic crust"
+        },
+        {
+            "name" : "meat lovers",
+            "price": 17.99,
+            "imgSource" : "/image/testPicture2.jpg",
+            "description" : "Seven types of meat on a classic crust"
+        },
+        {
+            "name" : "hawaian",
+            "price": 14.99,
+            "imgSource" : "/image/testPicture3.jpg",
+            "description" : "Ham and cheese with pineapple on a classic crust"
+        },
+        {
+            "name" : "Golgoroth",
+            "price": 500.99,
+            "imgSource" : "/image/testPicture4.jpeg",
+            "description" : "Fear won't save you"
+        },
+        {
+            "name" : "pepperoni",
+            "price": 15.99,
+            "imgSource" : "/image/testPicture.jpg",
+            "description" : "Peperoni and cheese on a classic crust"
+        },
+        {
+            "name" : "meat lovers",
+            "price": 17.99,
+            "imgSource" : "/image/testPicture2.jpg",
+            "description" : "Seven types of meat on a classic crust"
+        },
+        {
+            "name" : "hawaian",
+            "price": 14.99,
+            "imgSource" : "/image/testPicture3.jpg",
+            "description" : "Ham and cheese with pineapple on a classic crust"
+        },
+        {
+            "name" : "Golgoroth",
+            "price": 500.99,
+            "imgSource" : "/image/testPicture4.jpeg",
+            "description" : "Fear won't save you"
+        },
+        {
+            "name" : "pepperoni",
+            "price": 15.99,
+            "imgSource" : "/image/testPicture.jpg",
+            "description" : "Peperoni and cheese on a classic crust"
+        },
+        {
+            "name" : "meat lovers",
+            "price": 17.99,
+            "imgSource" : "/image/testPicture2.jpg",
+            "description" : "Seven types of meat on a classic crust"
+        },
+        {
+            "name" : "hawaian",
+            "price": 14.99,
+            "imgSource" : "/image/testPicture3.jpg",
+            "description" : "Ham and cheese with pineapple on a classic crust"
+        },
+        {
+            "name" : "Golgoroth",
+            "price": 500.99,
+            "imgSource" : "/image/testPicture4.jpeg",
+            "description" : "Fear won't save you"
         }
     ],
 
     "dessert":[
+        {
+            "name" : "pepperoni",
+            "price": 15.99,
+            "imgSource" : "/image/testPicture.jpg",
+            "description" : "Peperoni and cheese on a classic crust"
+        },
+        {
+            "name" : "meat lovers",
+            "price": 17.99,
+            "imgSource" : "/image/testPicture2.jpg",
+            "description" : "Seven types of meat on a classic crust"
+        },
+        {
+            "name" : "hawaian",
+            "price": 14.99,
+            "imgSource" : "/image/testPicture3.jpg",
+            "description" : "Ham and cheese with pineapple on a classic crust"
+        },
+        {
+            "name" : "Golgoroth",
+            "price": 500.99,
+            "imgSource" : "/image/testPicture4.jpeg",
+            "description" : "Fear won't save you"
+        },
+        {
+            "name" : "pepperoni",
+            "price": 15.99,
+            "imgSource" : "/image/testPicture.jpg",
+            "description" : "Peperoni and cheese on a classic crust"
+        },
+        {
+            "name" : "meat lovers",
+            "price": 17.99,
+            "imgSource" : "/image/testPicture2.jpg",
+            "description" : "Seven types of meat on a classic crust"
+        },
+        {
+            "name" : "hawaian",
+            "price": 14.99,
+            "imgSource" : "/image/testPicture3.jpg",
+            "description" : "Ham and cheese with pineapple on a classic crust"
+        },
+        {
+            "name" : "Golgoroth",
+            "price": 500.99,
+            "imgSource" : "/image/testPicture4.jpeg",
+            "description" : "Fear won't save you"
+        },
+        {
+            "name" : "pepperoni",
+            "price": 15.99,
+            "imgSource" : "/image/testPicture.jpg",
+            "description" : "Peperoni and cheese on a classic crust"
+        },
+        {
+            "name" : "meat lovers",
+            "price": 17.99,
+            "imgSource" : "/image/testPicture2.jpg",
+            "description" : "Seven types of meat on a classic crust"
+        },
+        {
+            "name" : "hawaian",
+            "price": 14.99,
+            "imgSource" : "/image/testPicture3.jpg",
+            "description" : "Ham and cheese with pineapple on a classic crust"
+        },
+        {
+            "name" : "Golgoroth",
+            "price": 500.99,
+            "imgSource" : "/image/testPicture4.jpeg",
+            "description" : "Fear won't save you"
+        },
         {
             "name" : "pepperoni",
             "price": 15.99,
