@@ -63,16 +63,16 @@ fetch("/js/database.json")
         }
         }
         const currentPage = trackCurrentPage();
-        if(currentPage == 'pizza.html'){
-        spawnItem(data.pizza);
+        if(currentPage == 'sides.html'){
+        spawnItem(data.side);
         } else if(currentPage == 'drinks.html'){
           spawnItem(data.drink);
-        } else if(currentPage == 'sides.html'){
-          spawnItem(data.side);
+        } else if(currentPage == 'pizza.html'){
+          spawnItem(data.pizza);
         } else if(currentPage == 'desserts.html'){
           spawnItem(data.dessert);
         } else {
-          console.log("womp womp yn")
+          console.log("womp womp")
         }
 
     })
