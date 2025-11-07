@@ -37,6 +37,9 @@ fetch("/js/database.json")
         bottomContainer.appendChild(descriptionBox);
 
         newItem.style.backgroundImage = `url('${itemData.imgSource}')`;
+        newItem.style.backgroundRepeat = 'no-repeat'; 
+        newItem.style.backgroundPosition = 'center'; 
+        newItem.style.backgroundSize = 'cover';
         newItem.style.position = 'relative';
         newItem.style.minHeight = '300px';
         newItem.style.fontSize = '1rem';

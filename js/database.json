@@ -93,7 +93,7 @@
         {
             "name": "Lobster and Caviar",
             "price": 420.69,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/LobsterAndCaviar.jpg",
             "description": "Sometimes you just gotta ball out and buy the most expensive shit on the menu"
         }
     ],
@@ -220,10 +220,10 @@
 
     "side":[
          {
-            "name" : "pepperoni",
+            "name" : "Wings",
             "price": 15.99,
             "imgSource" : "/image/testPicture.jpg",
-            "description" : "Peperoni and cheese on a classic crust"
+            "description" : "Classic"
         },
         {
             "name" : "meat lovers",
