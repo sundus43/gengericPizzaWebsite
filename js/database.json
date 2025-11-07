@@ -1,64 +1,100 @@
 {
     "pizza":[
         {
-            "name" : "1",
+            "name": "Classic Pepperoni",
             "price": 15.99,
-            "imgSource" : "/image/testPicture.jpg",
-            "description" : "Peperoni and cheese on a classic crust"
+            "imgSource": "/image/testPicture.jpg",
+            "description": "Pepperoni and cheese on a classic crust"
         },
         {
-            "name" : "2",
+            "name": "Meat Lovers",
             "price": 17.99,
-            "imgSource" : "/image/testPicture2.jpg",
-            "description" : "Seven types of meat on a classic crust"
+            "imgSource": "/image/testPicture.jpg",
+            "description": "Sausage, bacon, ham, and pepperoni on a classic crust"
         },
         {
-            "name" : "3",
+            "name": "Traditional Hawaiian",
             "price": 14.99,
-            "imgSource" : "/image/testPicture3.jpg",
-            "description" : "Ham and cheese with pineapple on a classic crust"
+            "imgSource": "/image/testPicture.jpg",
+            "description": "Ham and cheese with pineapple on a classic crust"
         },
         {
-            "name" : "4",
+            "name": "Triple Cheese Delight",
             "price": 15.99,
-            "imgSource" : "/image/testPicture4.jpeg",
-            "description" : "Havarti, chedder and swiss cheese on a classic crust"
+            "imgSource": "/image/testPicture.jpg",
+            "description": "Mozzarella, cheddar, and Swiss cheese on a classic crust"
         },
         {
-            "name" : "5",
+            "name": "BBQ Chicken Feast",
             "price": 17.99,
-            "imgSource" : "/image/testPicture2.jpg",
-            "description" : "Seven types of meat on a classic crust"
+            "imgSource": "/image/testPicture.jpg",
+            "description": "BBQ chicken, red onion, and green peppers with a smoky BBQ sauce base"
         },
         {
-            "name" : "6",
-            "price": 14.99,
-            "imgSource" : "/image/testPicture3.jpg",
-            "description" : "Ham and cheese with pineapple on a classic crust"
+            "name": "Supreme Veggie",
+            "price": 16.50,
+            "imgSource": "/image/testPicture.jpg",
+            "description": "Mushrooms, green peppers, onions, black olives, and tomatoes"
         },
         {
-            "name" : "7",
-            "price": 15.99,
-            "imgSource" : "/image/testPicture4.jpeg",
-            "description" : "Havarti, chedder and swiss cheese on a classic crust"
+            "name": "Pesto Margherita",
+            "price": 16.99,
+            "imgSource": "/image/testPicture.jpg",
+            "description": "Fresh mozzarella, basil, tomatoes, and a light pesto drizzle"
         },
         {
-            "name" : "Meat Lovers",
-            "price": 17.99,
-            "imgSource" : "/image/testPicture2.jpg",
-            "description" : "Seven types of meat on a classic crust"
+            "name": "Spicy Italian Sausage",
+            "price": 18.50,
+            "imgSource": "/image/testPicture.jpg",
+            "description": "Spicy Italian sausage, roasted red peppers, and parmesan"
         },
         {
-            "name" : "Hawaian",
-            "price": 14.99,
-            "imgSource" : "/image/testPicture3.jpg",
-            "description" : "Ham and cheese with pineapple on a classic crust"
+            "name": "Chicken Alfredo",
+            "price": 19.99,
+            "imgSource": "/image/testPicture.jpg",
+            "description": "Grilled chicken, spinach, and garlic on a creamy Alfredo sauce base"
         },
         {
-            "name" : "Three Cheese",
-            "price": 15.99,
-            "imgSource" : "/image/testPicture4.jpeg",
-            "description" : "Havarti, chedder and swiss cheese on a classic crust"
+            "name": "The Works",
+            "price": 20.99,
+            "imgSource": "/image/testPicture.jpg",
+            "description": "Every topping: pepperoni, sausage, peppers, onions, and mushrooms"
+        },
+        {
+            "name": "Buffalo Chicken",
+            "price": 18.99,
+            "imgSource": "/image/testPicture.jpg",
+            "description": "Tender chicken tossed in spicy buffalo sauce with mozzarella"
+        },
+        {
+            "name": "Mediterranean Lamb",
+            "price": 21.99,
+            "imgSource": "/image/testPicture.jpg",
+            "description": "Seasoned ground lamb, feta cheese, and sun-dried tomatoes"
+        },
+        {
+            "name": "Philly Steak & Cheese",
+            "price": 19.50,
+            "imgSource": "/image/testPicture.jpg",
+            "description": "Shaved steak, sautéed onions, and peppers with a cheese sauce base"
+        },
+        {
+            "name": "Garlic Shrimp",
+            "price": 22.99,
+            "imgSource": "/image/testPicture.jpg",
+            "description": "Succulent garlic shrimp and fresh parsley on a white garlic sauce base"
+        },
+        {
+            "name": "Taco Supreme",
+            "price": 17.50,
+            "imgSource": "/image/testPicture.jpg",
+            "description": "Seasoned beef, lettuce, tomato, and crushed chips (added after baking)"
+        },
+        {
+            "name": "Mushroom & Truffle",
+            "price": 24.99,
+            "imgSource": "/image/testPicture.jpg",
+            "description": "Assorted gourmet mushrooms and black truffle oil"
         }
     ],
 

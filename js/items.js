@@ -41,10 +41,12 @@ fetch("/js/database.json")
         newItem.style.minHeight = '300px';
         newItem.style.fontSize = '1rem';
         newItem.style.margin = '5px 0';
+        newItem.style.borderRadius = '10px';
         newItem.style.border = '1px solid #ccc';
 
         topContainer.style.height = '20%';
         topContainer.style.paddingLeft = '5px';
+        topContainer.style.borderRadius = '10px';
         topContainer.style.backgroundColor = 'var(--dark-translucent)';
 
         bottomContainer.style.backgroundColor = 'var(--accent-translucent)';
@@ -52,8 +54,10 @@ fetch("/js/database.json")
         bottomContainer.style.position = 'absolute';
         bottomContainer.style.bottom = '0px';
         bottomContainer.style.left = '0px';
+        bottomContainer.style.borderRadius = '10px';
         bottomContainer.style.minWidth = '100%';
         bottomContainer.style.padding = '5px';
+
 
         itemTarget[itemIndex].appendChild(newItem);
         }
@@ -69,12 +73,12 @@ fetch("/js/database.json")
     
     function trackCurrentPage() {
     //grabs filepath user is currrently viewing
-    const currentPath = window.location.pathname;
+    var currentPath = window.location.pathname;
 
     //cleans up filepath and returns it
     let pageName = currentPath.substring(currentPath.lastIndexOf('/') + 1);
     return pageName;
-}
+  }
 
     const currentPage = trackCurrentPage()
 
