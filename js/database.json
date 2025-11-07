@@ -26,13 +26,13 @@
         },
         {
             "name": "BBQ Chicken Feast",
-            "price": 17.99,
+            "price": 17.89,
             "imgSource": "/image/testPicture.jpg",
             "description": "BBQ chicken, red onion, and green peppers with a smoky BBQ sauce base"
         },
         {
             "name": "Supreme Veggie",
-            "price": 16.50,
+            "price": 69.69,
             "imgSource": "/image/testPicture.jpg",
             "description": "Mushrooms, green peppers, onions, black olives, and tomatoes"
         },
@@ -44,7 +44,7 @@
         },
         {
             "name": "Spicy Italian Sausage",
-            "price": 18.50,
+            "price": 18.69,
             "imgSource": "/image/testPicture.jpg",
             "description": "Spicy Italian sausage, roasted red peppers, and parmesan"
         },
@@ -74,7 +74,7 @@
         },
         {
             "name": "Philly Steak & Cheese",
-            "price": 19.50,
+            "price": 19.99,
             "imgSource": "/image/testPicture.jpg",
             "description": "Shaved steak, sautéed onions, and peppers with a cheese sauce base"
         },
@@ -86,15 +86,15 @@
         },
         {
             "name": "Taco Supreme",
-            "price": 17.50,
+            "price": 17.69,
             "imgSource": "/image/testPicture.jpg",
-            "description": "Seasoned beef, lettuce, tomato, and crushed chips (added after baking)"
+            "description": "Seasoned beef, lettuce, tomato, and crushed corn chips"
         },
         {
-            "name": "Mushroom & Truffle",
-            "price": 24.99,
+            "name": "Lobster and Caviar",
+            "price": 420.69,
             "imgSource": "/image/testPicture.jpg",
-            "description": "Assorted gourmet mushrooms and black truffle oil"
+            "description": "Sometimes you just gotta ball out and buy the most expensive shit on the menu"
         }
     ],
 
@@ -144,6 +144,60 @@
             "imgSource" : "/image/testPicture4.jpeg",
             "description" : "Fear won't save you"
         }
+    ],
+
+    "side":[
+         {
+            "name" : "pepperoni",
+            "price": 15.99,
+            "imgSource" : "/image/testPicture.jpg",
+            "description" : "Peperoni and cheese on a classic crust"
+        },
+        {
+            "name" : "meat lovers",
+            "price": 17.99,
+            "imgSource" : "/image/testPicture2.jpg",
+            "description" : "Seven types of meat on a classic crust"
+        },
+        {
+            "name" : "hawaian",
+            "price": 14.99,
+            "imgSource" : "/image/testPicture3.jpg",
+            "description" : "Ham and cheese with pineapple on a classic crust"
+        },
+        {
+            "name" : "Golgoroth",
+            "price": 500.99,
+            "imgSource" : "/image/testPicture4.jpeg",
+            "description" : "Fear won't save you"
+        }
+    ],
+
+    "dessert":[
+        {
+            "name" : "pepperoni",
+            "price": 15.99,
+            "imgSource" : "/image/testPicture.jpg",
+            "description" : "Peperoni and cheese on a classic crust"
+        },
+        {
+            "name" : "meat lovers",
+            "price": 17.99,
+            "imgSource" : "/image/testPicture2.jpg",
+            "description" : "Seven types of meat on a classic crust"
+        },
+        {
+            "name" : "hawaian",
+            "price": 14.99,
+            "imgSource" : "/image/testPicture3.jpg",
+            "description" : "Ham and cheese with pineapple on a classic crust"
+        },
+        {
+            "name" : "Golgoroth",
+            "price": 500.99,
+            "imgSource" : "/image/testPicture4.jpeg",
+            "description" : "Fear won't save you"
+        } 
     ]
 
 }

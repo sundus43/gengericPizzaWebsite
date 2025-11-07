@@ -66,8 +66,12 @@ fetch("/js/database.json")
         if(currentPage == 'pizza.html'){
         spawnItem(data.pizza);
         } else if(currentPage == 'drinks.html'){
-          spawnItem(data.drink)
-        } 
+          spawnItem(data.drink);
+        } else if(currentPage == 'sides.html'){
+          spawnItem(data.side);
+        } else if(currentPage == 'desserts.html'){
+          spawnItem(data.dessert);
+        }
 
     })
     
