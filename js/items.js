@@ -52,7 +52,7 @@ fetch("/js/database.json")
         newItem.style.backgroundSize = 'cover';
         newItem.style.position = 'relative';
         newItem.style.minHeight = '300px';
-        newItem.style.fontSize = '1rem';
+        newItem.style.fontSize = '.8rem';
         newItem.style.margin = '5px 0';
         newItem.style.borderRadius = '10px';
         newItem.style.border = '1px solid #ccc';
