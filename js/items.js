@@ -75,18 +75,25 @@ fetch("/js/database.json")
         itemTarget[itemIndex].appendChild(newItem);
         }
         }
+        
         const currentPage = trackCurrentPage();
-        if(currentPage == 'sides.html'){
-        spawnItem(data.side);
-        } else if(currentPage == 'drinks.html'){
+
+      switch (currentPage) {
+        case 'sides.html':
+          spawnItem(data.side);
+          break;
+        case 'drinks.html':
           spawnItem(data.drink);
-        } else if(currentPage == 'pizza.html'){
+          break;
+        case 'pizza.html':
           spawnItem(data.pizza);
-        } else if(currentPage == 'desserts.html'){
+          break;
+        case 'desserts.html':
           spawnItem(data.dessert);
-        } else {
-          console.log("womp womp")
-        }
+          break;
+        default:
+          console.log("womp womp");
+      }
 
     })
     
