@@ -138,7 +138,7 @@ fetch("/js/database.json")
         const variableIndex = dealIndex;
         newDealItem.addEventListener('click', () => {
         const newDealItem = {
-        "type": "pizza",
+        "type": "dealBox",
         "index": variableIndex,
         "amount": 1
         };
