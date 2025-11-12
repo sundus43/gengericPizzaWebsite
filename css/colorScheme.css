@@ -10,9 +10,9 @@ Filename: colorScheme.css
 :root{
 	--dark-color: rgb(20, 20, 20);
 	--light-color: rgb(36, 36, 36);
-	--accent-color: rgba(227, 151, 0);
+	--accent-color: rgb(227, 8, 0);
 
 	--dark-translucent: rgba(20, 20, 20, 0.85);
 	--light-translucent: rgba(36, 36, 36, 0.85);
-	--accent-translucent: rgba(227, 151, 0, 0.85);
+	--accent-translucent: rgba(227, 8, 0, 0.85);
 }

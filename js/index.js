@@ -36,9 +36,12 @@ fetch("/js/database.json")
         newHomeItem.appendChild(bottomContainer);
         bottomContainer.appendChild(descriptionBox);
 
+        topContainer.style.pointerEvents = 'none';
+        bottomContainer.style.pointerEvents = 'none';
+
         newHomeItem.style.backgroundImage = `url('${itemData.imgSource}')`;
         newHomeItem.style.position = 'relative';
-        newHomeItem.style.height = '1fr';
+        newHomeItem.style.height = '100%';
         newHomeItem.style.fontSize = '1rem';
         newHomeItem.style.margin = '5px 0';
         newHomeItem.style.border = '1px solid #ccc';
@@ -53,6 +56,31 @@ fetch("/js/database.json")
         bottomContainer.style.bottom = '0px';
         bottomContainer.style.left = '0px';
         bottomContainer.style.padding = '5px';
+
+        newHomeItem.addEventListener('mouseover', () => {
+        topContainer.style.backgroundColor = 'var(--accent-translucent)';
+        });
+        
+        newHomeItem.addEventListener('mouseleave', () => {
+        topContainer.style.backgroundColor = 'var(--dark-translucent)';
+        });
+        
+        const variableIndex = itemIndex;
+        newHomeItem.addEventListener('click', () => {
+        const newCartItem = {
+        "type": "pizza",
+        "index": variableIndex,
+        "amount": 1
+        };
+        
+        topContainer.style.backgroundColor = 'var(--dark-translucent)';
+        setTimeout(() => {
+          topContainer.style.backgroundColor = 'var(--accent-translucent)';
+        }, 50);
+
+        data.cart.push(newCartItem);
+        console.log(data.cart);
+        });
 
         homeTarget[itemIndex].appendChild(newHomeItem);
       }
@@ -100,15 +128,41 @@ fetch("/js/database.json")
         bottomContainer.style.left = '0px';
         bottomContainer.style.padding = '5px';
 
+        newDealItem.addEventListener('mouseover', () => {
+        topContainer.style.backgroundColor = 'var(--accent-translucent)';
+        });
+        
+        newDealItem.addEventListener('mouseleave', () => {
+        topContainer.style.backgroundColor = 'var(--dark-translucent)';
+        });
+        const variableIndex = dealIndex;
+        newDealItem.addEventListener('click', () => {
+        const newDealItem = {
+        "type": "pizza",
+        "index": variableIndex,
+        "amount": 1
+        };
+
+        topContainer.style.backgroundColor = 'var(--dark-translucent)';
+        setTimeout(() => {
+          topContainer.style.backgroundColor = 'var(--accent-translucent)';
+        }, 50);
+        
+        data.cart.push(newDealItem);
+        console.log(data.cart);
+        });
+
         bestSellingTarget[dealIndex].appendChild(newDealItem);
       }
     }
 
     spawnHomeItem();
-
     dealBoxItem();
+
   })
   .catch(error => {
     console.error('Error fetching the JSON data:', error);
   });
+
+
 
