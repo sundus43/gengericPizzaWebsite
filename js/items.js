@@ -1,3 +1,13 @@
+/*
+Javascript for item instantiation on pizza, drinks, sides, and dessert pages
+Author: Luke Walsh
+Date: November 12th, 2025
+
+Filename: items.js
+Description: This script instantiates objects from our json database
+and displays them on the html pages depending on which page the user is viewing 
+             
+*/
 fetch("/js/database.json")
   .then(response => {
     if (!response.ok) {
