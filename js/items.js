@@ -96,6 +96,10 @@ fetch("/js/database.json")
       }
 
     })
+        
+    .catch(error => {
+    console.error('Error fetching the JSON data:', error);
+  });
     
     function trackCurrentPage() {
     //grabs filepath user is currrently viewing
@@ -106,12 +110,7 @@ fetch("/js/database.json")
     return pageName;
   }
 
-    const currentPage = trackCurrentPage()
 
-
-    .catch(error => {
-    console.error('Error fetching the JSON data:', error);
-  });
 
 
     
