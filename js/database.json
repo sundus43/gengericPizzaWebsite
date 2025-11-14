@@ -3,25 +3,25 @@
         {
             "name": "Classic Pepperoni",
             "price": 15.99,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/pepperoni.jpg",
             "description": "Pepperoni and cheese on a classic crust"
         },
         {
             "name": "Meat Lovers",
             "price": 17.99,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/meatLovers.jpg",
             "description": "Sausage, bacon, ham, and pepperoni on a classic crust"
         },
         {
             "name": "Traditional Hawaiian",
             "price": 14.99,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/Hawaian.jpg",
             "description": "Ham and cheese with pineapple on a classic crust"
         },
         {
             "name": "Triple Cheese Delight",
             "price": 15.99,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/tripleCheeseDelight.jpg",
             "description": "Mozzarella, cheddar, and Swiss cheese on a classic crust"
         },
         {
@@ -102,19 +102,19 @@
         {
             "name" : "Medium Meal Deal",
             "price": 22.99,
-            "imgSource" : "/image/testPicture.jpg",
+            "imgSource" : "/image/PizzaImages/mediumCombo.png",
             "description" : "Two medium pizzas of your choice, with a side of crazy bread."
         },
         {
             "name" : "Mega Combo Pack",
             "price": 35.59,
-            "imgSource" : "/image/testPicture2.jpg",
+            "imgSource" : "/image/PizzaImages/megaCombo.png",
             "description" : "Pepperoni, Three Cheese, and Hawaian pizzas."
         },
         {
             "name" : "Pizza Combo",
             "price": 18.99,
-            "imgSource" : "/image/testPicture3.jpg",
+            "imgSource" : "/image/PizzaImages/pizzaCombo.png",
             "description" : "One medium pizza of your choice, a drink and crazy bread"
         }
     ],

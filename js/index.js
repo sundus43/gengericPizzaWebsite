@@ -46,6 +46,8 @@ fetch("/js/database.json")
         newHomeItem.style.fontSize = '1rem';
         newHomeItem.style.margin = '5px 0';
         newHomeItem.style.border = '1px solid #ccc';
+        newHomeItem.style.backgroundRepeat = 'no-repeat';
+        newHomeItem.style.backgroundSize = 'cover';
 
         topContainer.style.height = 'auto';
         topContainer.style.paddingLeft = '5px';
