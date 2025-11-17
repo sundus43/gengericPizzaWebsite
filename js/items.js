@@ -83,10 +83,29 @@ fetch("/js/database.json")
         topContainer.style.backgroundColor = 'var(--dark-translucent)';
         });
         
+        const variableType = currentType;
         const variableIndex = itemIndex;
+
+        switch (currentType) {
+        case 'sides.html':
+          currentType = "side";
+          break;
+        case 'drinks.html':
+          currentType = "drink";
+          break;
+        case 'pizza.html':
+          currentType = "pizza";
+          break;
+        case 'desserts.html':
+          currentType = "dessert";
+          break;
+        default:
+          console.log("womp womp");
+      }
+
         newItem.addEventListener('click', () => {
         const newCartItem = {
-        "type": "pizza",
+        "type": variableType,
         "index": variableIndex,
         "amount": 1
         };
@@ -105,6 +124,7 @@ fetch("/js/database.json")
         }
         }
         
+        var currentType = trackCurrentPage();
         const currentPage = trackCurrentPage();
 
       switch (currentPage) {
