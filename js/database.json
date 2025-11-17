@@ -319,10 +319,34 @@
 
     "dessert":[
         {
-            "name" : "pepperoni",
+            "name" : "Cinnamon Sticks",
+            "price": 11.89,
+            "imgSource" : "/image/dessertImages/cinnamonSticks.png",
+            "description" : "Classic fried dough strips tossed in cinnamon sugar."
+        },
+        {
+            "name" : "Nutella Za",
+            "price": 15.49,
+            "imgSource" : "/image/dessertImages/nutellaZa.png",
+            "description" : "A sweet pizza crust spread with Nutella, often with sprinkles and whipped cream."
+        },
+        {
+            "name" : "The Sweet Cheeks Calzone",
+            "price": 10.67,
+            "imgSource" : "/image/dessertImages/sweetCheeksCalzone.png",
+            "description" : "A dessert calzone filled with cream cheese, fruit, or chocolate."
+        },
+        {
+            "name" : "Maple Dough Knots",
+            "price": 7.99,
+            "imgSource" : "/image/dessertImages/mapleDoughKnots.png",
+            "description" : "Soft, twisted dough knots with a Canadian maple glaze."
+        },
+        {
+            "name" : "Chocolate Brownie Blitz",
             "price": 15.99,
-            "imgSource" : "/image/testPicture.jpg",
-            "description" : "Peperoni and cheese on a classic crust"
+            "imgSource" : "/image/dessertImages/chocolateBrownieBlitz.png",
+            "description" : "A gooey, often pre-portioned, triple chocolate brownie."
         },
         {
             "name" : "meat lovers",
@@ -331,58 +355,34 @@
             "description" : "Seven types of meat on a classic crust"
         },
         {
-            "name" : "hawaian",
-            "price": 14.99,
+            "name" : "New York Cheesecake",
+            "price": 67.67,
+            "imgSource" : "/image/dessertImages/newYorkChessecake.png",
+            "description" : "An entire new york cheesecake, flown in from new york."
+        },
+        {
+            "name" : "Vanilla Ice Cream",
+            "price": 3.99,
+            "imgSource" : "/image/dessertImages/vanillaIceCream.png",
+            "description" : "Simple, classic, often served alongside another dessert."
+        },
+        {
+            "name" : "Caramel Apple Pie",
+            "price": 18.99,
+            "imgSource" : "/image/dessertImages/caramelApplePie.png",
+            "description" : "A baked apple pie, topped with caramel drizzle."
+        },
+        {
+            "name" : "Deep Fried Mars Bar",
+            "price": 5.99,
+            "imgSource" : "/image/dessertImages/deepFriedMarsBar.png",
+            "description" : "A truly indulgent, battered, and deep-fried chocolate bar."
+        },
+        {
+            "name" : "Chocolate Dipping Dough",
+            "price": 7.67,
             "imgSource" : "/image/testPicture3.jpg",
-            "description" : "Ham and cheese with pineapple on a classic crust"
-        },
-        {
-            "name" : "Golgoroth",
-            "price": 500.99,
-            "imgSource" : "/image/testPicture4.jpeg",
-            "description" : "Fear won't save you"
-        },
-        {
-            "name" : "pepperoni",
-            "price": 15.99,
-            "imgSource" : "/image/testPicture.jpg",
-            "description" : "Peperoni and cheese on a classic crust"
-        },
-        {
-            "name" : "meat lovers",
-            "price": 17.99,
-            "imgSource" : "/image/testPicture2.jpg",
-            "description" : "Seven types of meat on a classic crust"
-        },
-        {
-            "name" : "hawaian",
-            "price": 14.99,
-            "imgSource" : "/image/testPicture3.jpg",
-            "description" : "Ham and cheese with pineapple on a classic crust"
-        },
-        {
-            "name" : "Golgoroth",
-            "price": 500.99,
-            "imgSource" : "/image/testPicture4.jpeg",
-            "description" : "Fear won't save you"
-        },
-        {
-            "name" : "pepperoni",
-            "price": 15.99,
-            "imgSource" : "/image/testPicture.jpg",
-            "description" : "Peperoni and cheese on a classic crust"
-        },
-        {
-            "name" : "meat lovers",
-            "price": 17.99,
-            "imgSource" : "/image/testPicture2.jpg",
-            "description" : "Seven types of meat on a classic crust"
-        },
-        {
-            "name" : "hawaian",
-            "price": 14.99,
-            "imgSource" : "/image/testPicture3.jpg",
-            "description" : "Ham and cheese with pineapple on a classic crust"
+            "description" : "Bite-sized pieces of dough for dipping in chocolate sauce."
         },
         {
             "name" : "Golgoroth",

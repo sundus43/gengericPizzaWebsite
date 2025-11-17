@@ -46,6 +46,9 @@ fetch("/js/database.json")
         newItem.appendChild(bottomContainer);
         bottomContainer.appendChild(descriptionBox);
 
+        topContainer.style.pointerEvents = 'none';
+        bottomContainer.style.pointerEvents = 'none';
+
         newItem.style.backgroundImage = `url('${itemData.imgSource}')`;
         newItem.style.backgroundRepeat = 'no-repeat'; 
         newItem.style.backgroundPosition = 'center'; 
@@ -71,11 +74,57 @@ fetch("/js/database.json")
         bottomContainer.style.minWidth = '100%';
         bottomContainer.style.padding = '5px';
 
+        
+        newItem.addEventListener('mouseover', () => {
+        topContainer.style.backgroundColor = 'var(--accent-translucent)';
+        });
+        
+        newItem.addEventListener('mouseleave', () => {
+        topContainer.style.backgroundColor = 'var(--dark-translucent)';
+        });
+        
+        const variableType = currentType;
+        const variableIndex = itemIndex;
+
+        switch (currentType) {
+        case 'sides.html':
+          currentType = "side";
+          break;
+        case 'drinks.html':
+          currentType = "drink";
+          break;
+        case 'pizza.html':
+          currentType = "pizza";
+          break;
+        case 'desserts.html':
+          currentType = "dessert";
+          break;
+        default:
+          console.log("womp womp");
+      }
+
+        newItem.addEventListener('click', () => {
+        const newCartItem = {
+        "type": variableType,
+        "index": variableIndex,
+        "amount": 1
+        };
+        
+        topContainer.style.backgroundColor = 'var(--dark-translucent)';
+        setTimeout(() => {
+          topContainer.style.backgroundColor = 'var(--accent-translucent)';
+        }, 50);
+
+        data.cart.push(newCartItem);
+        console.log(data.cart);
+        });
+
 
         itemTarget[itemIndex].appendChild(newItem);
         }
         }
         
+        var currentType = trackCurrentPage();
         const currentPage = trackCurrentPage();
 
       switch (currentPage) {
