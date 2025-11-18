@@ -101,9 +101,9 @@ fetch("/js/database.json")
         /*Saving to localstorage*/
         localStorage.setItem('myPizzaCart', JSON.stringify(currentCart));
         
-        /*Pulling from localstorage*/
+        /*Pulling from localstorage and printing to console*/
         const savedCart = JSON.parse(localStorage.getItem('myPizzaCart'));
-        console.log("Found these items:", savedCart);
+        console.log("Found these items:", savedCart);1
         });
 
         target[itemIndex].appendChild(newHomeItem);
