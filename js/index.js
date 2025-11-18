@@ -81,8 +81,12 @@ fetch("/js/database.json")
           topContainer.style.backgroundColor = 'var(--accent-translucent)';
         }, 50);
 
-        data.cart.push(newCartItem);
-        console.log(data.cart);
+        let currentCart = JSON.parse(localStorage.getItem('myPizzaCart')) || [];
+        currentCart.push(newCartItem);
+        localStorage.setItem('myPizzaCart', JSON.stringify(currentCart));
+        
+        const savedCart = JSON.parse(localStorage.getItem('myPizzaCart'));
+        console.log("Found these items:", savedCart);
         });
 
         target[itemIndex].appendChild(newHomeItem);
