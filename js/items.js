@@ -83,21 +83,21 @@ fetch("/js/database.json")
         topContainer.style.backgroundColor = 'var(--dark-translucent)';
         });
         
-        const variableType = currentType;
+        var variableType = currentType;
         const variableIndex = itemIndex;
 
-        switch (currentType) {
+        switch (variableType) {
         case 'sides.html':
-          currentType = "side";
+          variableType = "side";
           break;
         case 'drinks.html':
-          currentType = "drink";
+          variableType = "drink";
           break;
         case 'pizza.html':
-          currentType = "pizza";
+          variableType = "pizza";
           break;
         case 'desserts.html':
-          currentType = "dessert";
+          variableType = "dessert";
           break;
         default:
           console.log("womp womp");
