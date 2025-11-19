@@ -2,7 +2,15 @@
 
 // This file contains functions to manage the cart state in localStorage
 // and to add items to the cart from various pages.
+function getCartItems() {
+    const cartJson = localStorage.getItem('shoppingCart');
+    return cartJson ? JSON.parse(cartJson) : [];
+}
 
+// Save the updated cart back to browser storage
+function saveCartItems(cartState) {
+    localStorage.setItem('shoppingCart', JSON.stringify(cartState));
+}
 // The main action when an item is clicked
 function addToCart(type, index) {
     let cartList = getCartItems();
@@ -34,6 +42,30 @@ function addToCart(type, index) {
             renderCartItems(cartList);
         }
     }
+
+    function removeItemFromCart(type, index) { 
+    let cartList = getCartItems();
+    
+    // Find the item's position in the array
+    const itemIndexToRemove = cartList.findIndex(
+        item => item.type === type && item.index === index
+    );
+
+    if (itemIndexToRemove !== -1) {
+        cartList.splice(itemIndexToRemove, 1);
+        saveCartItems(cartList);
+        
+        // CRITICAL: Call the global renderer function from cart.js to refresh the view
+        if (typeof renderCartItems === 'function') {
+            renderCartItems(cartList);
+        } else {
+            // Fallback
+            window.location.reload(); 
+        }
+
+        console.log(`Item removed from storage: ${type} at index ${index}.`);
+    }
+}
 
 // Helper function to call after a full quantity loop or button click
 function saveAndRefreshCart() {
