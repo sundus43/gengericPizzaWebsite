@@ -22,8 +22,8 @@ Description: This stylesheet defines the layout and styling for the shopping car
 
             footer { grid-row: 3; }
 
-            /* MAIN GRID: Two columns (Left Panel | Right Panel) */
-            main {
+        /* MAIN GRID: Two columns (Left Panel | Right Panel) */
+        main {
                 grid-row: 2;
                 display: grid;
                 grid-template-columns: 2fr 1fr; 

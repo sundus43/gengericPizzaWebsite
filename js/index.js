@@ -70,21 +70,16 @@ fetch("/js/database.json")
         
         const variableIndex = itemIndex;
         newHomeItem.addEventListener('click', () => {
-        const newCartItem = {
-        "type": type,
-        "index": variableIndex,
-        "amount": 1
-        };
+        addToCart(type, variableIndex);
         
         topContainer.style.backgroundColor = 'var(--dark-translucent)';
         setTimeout(() => {
           topContainer.style.backgroundColor = 'var(--accent-translucent)';
         }, 50);
 
-        data.cart.push(newCartItem);
-        console.log(data.cart);
-        });
-
+        
+      });
+      
         target[itemIndex].appendChild(newHomeItem);
       }
     }

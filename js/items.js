@@ -104,19 +104,14 @@ fetch("/js/database.json")
       }
 
         newItem.addEventListener('click', () => {
-        const newCartItem = {
-        "type": variableType,
-        "index": variableIndex,
-        "amount": 1
-        };
+        addToCart(variableType, variableIndex);
         
         topContainer.style.backgroundColor = 'var(--dark-translucent)';
         setTimeout(() => {
           topContainer.style.backgroundColor = 'var(--accent-translucent)';
         }, 50);
 
-        data.cart.push(newCartItem);
-        console.log(data.cart);
+        
         });
 
 
