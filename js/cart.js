@@ -8,20 +8,11 @@ Description: This script manages the shopping cart functionality including rende
              calculating totals, and handling quantity changes.
              
 */
+// This file RELIES on getCartItems, saveCartItems, and removeItemFromCart
+// being defined GLOBALLY in productHandler.js.
 
 // GLOBAL VARIABLE to hold the database after fetching
 let PRODUCT_DATABASE; 
-
-// Get the current cart from browser storage
-function getCartItems() {
-    const cartJson = localStorage.getItem('shoppingCart');
-    return cartJson ? JSON.parse(cartJson) : [];
-}
-
-// Save the updated cart back to browser storage
-function saveCartItems(cartState) {
-    localStorage.setItem('shoppingCart', JSON.stringify(cartState));
-}
 
 // Function to find product details from the loaded database
 function findProductDetails(item) {
@@ -73,8 +64,8 @@ function updateCart() {
         // Gather valid item data to save, only if the item has been added at least once.
         // save the quantity the user typed, even if it's 0.
         itemsToSave.push({
-            type: item.dataset.itemType,
-            index: parseInt(item.dataset.itemIndex),
+            type: type,
+            index: index,
             amount: quantity 
         });
     });
@@ -155,20 +146,11 @@ function removeItemFromCart(type, index) {
         
         // Save the updated list immediately
         saveCartItems(cartList);
-        
-        // Re-render the cart page to reflect the deletion
-        if (typeof renderCartItems === 'function') {
-            renderCartItems(cartList);
-        } else {
-            // Fallback
-            window.location.reload(); 
-        }
-
-        console.log(`Item removed from storage: ${type} at index ${index}.`);
-    }
+        renderCartItems(cartList);
+   } 
 }
 
-// --- ASYNCHRONOUS INITIALIZATION: Loads data, then renders cart ---
+// ASYNCHRONOUS INITIALIZATION: Loads data, then renders cart
 
 document.addEventListener('DOMContentLoaded', () => {
     // 1. Start loading the JSON file

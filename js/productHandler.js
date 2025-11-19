@@ -54,26 +54,7 @@ function addToCart(type, index) {
     if (itemIndexToRemove !== -1) {
         cartList.splice(itemIndexToRemove, 1);
         saveCartItems(cartList);
-        
-        // CRITICAL: Call the global renderer function from cart.js to refresh the view
-        if (typeof renderCartItems === 'function') {
-            renderCartItems(cartList);
-        } else {
-            // Fallback
-            window.location.reload(); 
-        }
-
-        console.log(`Item removed from storage: ${type} at index ${index}.`);
     }
 }
 
-// Helper function to call after a full quantity loop or button click
-function saveAndRefreshCart() {
-    const cartList = getCartState();
-    // Assuming renderCartItems is global in cart.js
-    if (typeof renderCartItems === 'function') {
-        renderCartItems(cartList);
-    } else {
-        window.location.reload(); 
-    }
-}
+
