@@ -9,6 +9,9 @@ Description: This script manages the shopping cart functionality including rende
              
 */
 
+// GLOBAL VARIABLE to hold the database after fetching
+let PRODUCT_DATABASE; 
+
 // Get the current cart from browser storage
 function getCartItems() {
     const cartJson = localStorage.getItem('shoppingCart');
@@ -19,11 +22,6 @@ function getCartItems() {
 function saveCartItems(cartState) {
     localStorage.setItem('shoppingCart', JSON.stringify(cartState));
 }
-
-// -----------------------------------------------------------------
-
-// GLOBAL VARIABLE to hold the database after fetching
-let PRODUCT_DATABASE; 
 
 // Function to find product details from the loaded database
 function findProductDetails(item) {
@@ -42,7 +40,7 @@ function updateCart() {
     // Note for my understanding: This function calculates totals and saves the new quantities to storage.
     // It is designed to be called by onchange events and ensures the loop breaks 
     // by only redrawing (via removeItemFromCart) when a deletion occurs (quantity = 0).
-    
+
     let grandTotal = 0;
     const cartItems = document.querySelectorAll('.cart-item');
     
@@ -81,14 +79,11 @@ function updateCart() {
         });
     });
 
+    // Update the grand total display
     const totalElement = document.querySelector('.cart-total');
     totalElement.textContent = `Total: $${grandTotal.toFixed(2)}`;
 
-    // Save the updated valid quantities and redraw the cart
-    // We already handled items with quantity=0 earlier (calling removeItemFromCart).
-    // Now we save the valid items (stored in itemsToSave) and re-render.
-
-    saveCartItems(itemsToSave); // Save the list of valid items
+    saveCartItems(itemsToSave); // Save the final list of valid items
 }
 
 // Function to build and show the cart list (renderCartItems)
