@@ -357,7 +357,7 @@
         {
             "name" : "New York Cheesecake",
             "price": 67.67,
-            "imgSource" : "/image/dessertImages/newYorkChessecake.png",
+            "imgSource" : "/image/dessertImages/newYorkCheesecake.png",
             "description" : "An entire new york cheesecake, flown in from new york."
         },
         {
@@ -414,11 +414,7 @@
             "imgSource" : "/image/testPicture4.jpeg",
             "description" : "Fear won't save you"
         } 
-    ],
-    "cart":[
-
     ]
-
 }
 
 

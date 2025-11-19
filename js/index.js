@@ -1,3 +1,5 @@
+//clear db: localStorage.removeItem('myPizzaCart');
+
 fetch("/js/database.json")
   .then(response => {
     if (!response.ok) {
@@ -6,7 +8,6 @@ fetch("/js/database.json")
     return response.json();
   })
   .then(data => {
-
     const homeTarget = document.getElementsByClassName('homeItemTarget');
     const bestSellingTarget = document.getElementsByClassName('bestSellingTarget');
 
@@ -77,9 +78,36 @@ fetch("/js/database.json")
           topContainer.style.backgroundColor = 'var(--accent-translucent)';
         }, 50);
 
+<<<<<<< HEAD
         
       });
       
+=======
+        /*Setting up localstorage (loading it in)*/
+        let currentCart = JSON.parse(localStorage.getItem('myPizzaCart')) || [];
+
+        /*Checks if item exists, and adds one if it does*/
+        elementExists = false;
+        currentCart.forEach(element => {
+          if(element.type == newCartItem.type && element.index == newCartItem.index){
+            element.amount++;
+            elementExists = true;
+          }
+        });
+
+        /*Creates item if it does not exist*/
+        if(elementExists!=true)
+          currentCart.push(newCartItem);
+
+        /*Saving to localstorage*/
+        localStorage.setItem('myPizzaCart', JSON.stringify(currentCart));
+        
+        /*Pulling from localstorage and printing to console*/
+        const savedCart = JSON.parse(localStorage.getItem('myPizzaCart'));
+        console.log("Found these items:", savedCart);1
+        });
+
+>>>>>>> ad95f4b2ef9c2e4855b1ff9af26371228e204f8b
         target[itemIndex].appendChild(newHomeItem);
       }
     }
