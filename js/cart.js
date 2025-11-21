@@ -1,17 +1,14 @@
 /*
-Style Sheet for cart page
+Style Methods for cart page
 Author: Sundus Kalyar
 Date: November 19th, 2025
 
 Filename: cart.js
 Description: This script manages the shopping cart functionality including rendering cart items,
              calculating totals, and handling quantity changes.
-             
+             This file also RELIES on getCartItems, saveCartItems, and removeItemFromCart
+             being defined GLOBALLY in productHandler.js.          
 */
-// This file RELIES on getCartItems, saveCartItems, and removeItemFromCart
-// being defined GLOBALLY in productHandler.js.
-
-// GLOBAL VARIABLE to hold the database after fetching
 let PRODUCT_DATABASE; 
 
 // Function to find product details from the loaded database
@@ -26,16 +23,11 @@ function findProductDetails(item) {
     return details;
 }
 
-// Function to calculate and update the total (updateCart logic remains the same)
 function updateCart() {
-    // Note for my understanding: This function calculates totals and saves the new quantities to storage.
-    // It is designed to be called by onchange events and ensures the loop breaks 
-    // by only redrawing (via removeItemFromCart) when a deletion occurs (quantity = 0).
 
     let grandTotal = 0;
     const cartItems = document.querySelectorAll('.cart-item');
     
-    // save the valid items back to storage after the loop completes
     const itemsToSave = [];
 
     cartItems.forEach(item => {
@@ -46,23 +38,18 @@ function updateCart() {
         const price = parseFloat(priceElement.textContent);
         let quantity = parseInt(quantityInput.value || 0);
 
-        // Get unique identifiers from the HTML element
         const type = item.dataset.itemType; 
         const index = parseInt(item.dataset.itemIndex);
 
-        //DELETE LOGIC: // If quantity is 0, delete it from persistent storage AND re-render immediately.
         if (quantity === 0) {
             removeItemFromCart(type, index); 
-            return; // Exit the loop because the cart is now being redrawn
+            return;
         }
 
-        // Calculate subtotal and add to grand total only if quanitity is greater than 0
         const subtotal = (quantity > 0) ? (price * quantity) : 0.00;
         subtotalElement.textContent = subtotal.toFixed(2);
         grandTotal += subtotal;
 
-        // Gather valid item data to save, only if the item has been added at least once.
-        // save the quantity the user typed, even if it's 0.
         itemsToSave.push({
             type: type,
             index: index,
@@ -74,13 +61,11 @@ function updateCart() {
     const totalElement = document.querySelector('.cart-total');
     totalElement.textContent = `Total: $${grandTotal.toFixed(2)}`;
 
-    saveCartItems(itemsToSave); // Save the final list of valid items
+    saveCartItems(itemsToSave); 
 }
 
 // Function to build and show the cart list (renderCartItems)
 function renderCartItems(cartState) {
-    // Comment for my understanding: //This function must NOT call updateCart() unless it is the final step
-    // in the initialization or render process. Calling it mid-render causes an infinite loop.
 
     const container = document.querySelector('.cart-items-container');
     container.innerHTML = ''; 
@@ -98,7 +83,7 @@ function renderCartItems(cartState) {
             const price = details.price;
             const subtotal = price * item.amount; 
 
-            // Generate the HTML using the persistent item.amount
+            // Generate the HTML using the item.amount
             const itemHTML = `
                 <div class="cart-item" data-item-type="${item.type}" data-item-index="${item.index}">
                     <div class="item-image">
@@ -116,7 +101,6 @@ function renderCartItems(cartState) {
                                    min="0"
                                    onchange="updateCart()">
                         </div>
-
                         <p>Subtotal: $<span class="item-subtotal">${subtotal.toFixed(2)}</span></p>
                     </div>
                 </div>
@@ -130,30 +114,7 @@ function renderCartItems(cartState) {
     updateCart(); 
 }
 
-// Function to remove a specific item from the persistent cart
-function removeItemFromCart(type, index) {
-    // NOTE: This uses saveCartItems and getCartItems, which must also be defined in this file (see below)
-    let cartList = getCartItems();
-    
-    // Find the item's position in the array
-    const itemIndexToRemove = cartList.findIndex(
-        item => item.type === type && item.index === index
-    );
-
-    if (itemIndexToRemove !== -1) {
-        // Remove the item using the splice method
-        cartList.splice(itemIndexToRemove, 1);
-        
-        // Save the updated list immediately
-        saveCartItems(cartList);
-        renderCartItems(cartList);
-   } 
-}
-
-// ASYNCHRONOUS INITIALIZATION: Loads data, then renders cart
-
 document.addEventListener('DOMContentLoaded', () => {
-    // 1. Start loading the JSON file
     fetch("/js/database.json")
       .then(response => {
         if (!response.ok) {
@@ -162,16 +123,13 @@ document.addEventListener('DOMContentLoaded', () => {
         return response.json();
       })
       .then(data => {
-        // 2. Save the loaded data globally
         PRODUCT_DATABASE = data; 
         
-        // 3. Now get the persistent cart state and render
         const currentCartState = getCartItems(); 
         renderCartItems(currentCartState);
       })
       .catch(error => {
         console.error('Error fetching the JSON data for cart:', error);
-        // Show an error message if loading fails
         document.querySelector('.cart-items-container').innerHTML = 
           '<p style="color: red; padding: 20px;">Error loading menu data. Please run on a local server.</p>';
       });
