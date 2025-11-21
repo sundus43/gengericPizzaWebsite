@@ -69,7 +69,7 @@ fetch("/js/database.json")
         
         const variableIndex = itemIndex;
         newHomeItem.addEventListener('click', () => {
-        console.log("ITEM CLICKED!");
+        console.log("ITEM CLICKED!"); 
         addToCart(type, variableIndex);
         
         topContainer.style.backgroundColor = 'var(--dark-translucent)';
