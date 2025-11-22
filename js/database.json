@@ -33,61 +33,61 @@
         {
             "name": "Supreme Veggie",
             "price": 69.69,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/supremeVeggie.png",
             "description": "Mushrooms, green peppers, onions, black olives, and tomatoes"
         },
         {
             "name": "Pesto Margherita",
             "price": 16.99,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/pestoMargherita.png",
             "description": "Fresh mozzarella, basil, tomatoes, and a light pesto drizzle"
         },
         {
             "name": "Spicy Italian Sausage",
             "price": 18.69,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/italianSausage.png",
             "description": "Spicy Italian sausage, roasted red peppers, and parmesan"
         },
         {
             "name": "Chicken Alfredo",
             "price": 19.99,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/chickenAlfredo.png",
             "description": "Grilled chicken, spinach, and garlic on a creamy Alfredo sauce base"
         },
         {
             "name": "The Works",
             "price": 20.99,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/theWorks.png",
             "description": "Every topping: pepperoni, sausage, peppers, onions, and mushrooms"
         },
         {
             "name": "Buffalo Chicken",
             "price": 18.99,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/buffaloChicken.png",
             "description": "Tender chicken tossed in spicy buffalo sauce with mozzarella"
         },
         {
             "name": "Mediterranean Lamb",
             "price": 21.99,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/mediterraneanLamb.png",
             "description": "Seasoned ground lamb, feta cheese, and sun-dried tomatoes"
         },
         {
             "name": "Philly Steak & Cheese",
             "price": 19.99,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/supremeVeggie.png",
             "description": "Shaved steak, sautéed onions, and peppers with a cheese sauce base"
         },
         {
             "name": "Garlic Shrimp",
             "price": 22.99,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/garlicShrimp.png",
             "description": "Succulent garlic shrimp and fresh parsley on a white garlic sauce base"
         },
         {
             "name": "Taco Supreme",
             "price": 17.69,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/tacoSupreme.png",
             "description": "Seasoned beef, lettuce, tomato, and crushed corn chips"
         },
         {
@@ -123,97 +123,97 @@
         {
             "name" : "BIG Cola",
             "price": 2.99,
-            "imgSource" : "/image/testPicture.jpg",
+            "imgSource" : "/image/drinkImages/bigCola.png",
             "description" : "Classic offbrand Coca-Cola "
         },
         {
             "name" : "Bepsi",
             "price": 2.99,
-            "imgSource" : "/image/testPicture2.jpg",
+            "imgSource" : "/image/drinkImages/bepsiCola.png",
             "description" : "Classic offbrand Pepsi"
         },
         {
             "name" : "Diet Sprite",
             "price": 2.99,
-            "imgSource" : "/image/testPicture3.jpg",
+            "imgSource" : "/image/drinkImages/dietSprite.png",
             "description" : "Zero Calorie Sprite"
         },
         {
             "name" : "Mr. Pibb",
             "price": 2.99,
-            "imgSource" : "/image/testPicture4.jpeg",
+            "imgSource" : "/image/drinkImages/mrPibb.png",
             "description" : "The better version of Dr. Pepper"
         },
         {
             "name" : "Dr. Thunder",
             "price": 1.99,
-            "imgSource" : "/image/testPicture.jpg",
+            "imgSource" : "/image/drinkImages/drThunder.png",
             "description" : "The worse version of Mr. Pibb"
         },
         {
             "name" : "7 Up",
             "price": 7.83,
-            "imgSource" : "/image/testPicture2.jpg",
+            "imgSource" : "/image/drinkImages/7up.png",
             "description" : "Classic grandparent's fridge find"
         },
         {
             "name" : "Sprint",
             "price": 2.99,
-            "imgSource" : "/image/testPicture3.jpg",
+            "imgSource" : "/image/drinkImages/sprintSoda.png",
             "description" : "Will have you sprinting around the room"
         },
         {
             "name" : "Cherry Cola",
             "price": 3.99,
-            "imgSource" : "/image/testPicture4.jpeg",
+            "imgSource" : "/image/drinkImages/cherryCola.png",
             "description" : "Classic cola with a cherry twist"
         },
         {
             "name" : "Fountain Mist",
             "price": 1.99,
-            "imgSource" : "/image/testPicture.jpg",
+            "imgSource" : "/image/drinkImages/fountainMist.png",
             "description" : "Ripoff Mountain Dew never tasted so good"
         },
         {
             "name" : "Mountain Lightning",
             "price": 1.99,
-            "imgSource" : "/image/testPicture2.jpg",
+            "imgSource" : "/image/drinkImages/mountainLightning.png",
             "description" : "Walmart brand Mountain Dew"
         },
         {
             "name" : "Hillbilly Holler",
             "price": 1.99,
-            "imgSource" : "/image/testPicture3.jpg",
+            "imgSource" : "/image/drinkImages/hillbillyHoller.png",
             "description" : "Yes this is a real soda brand"
         },
         {
             "name" : "Dr. Dynamite",
             "price": 1.99,
-            "imgSource" : "/image/testPicture4.jpeg",
+            "imgSource" : "/image/drinkImages/drDynamite.png",
             "description" : "Even worse version of Dr. Pibb"
         },
         {
             "name" : "Orange Crush",
             "price": 2.99,
-            "imgSource" : "/image/testPicture.jpg",
+            "imgSource" : "/image/drinkImages/orangeCrush.png",
             "description" : "So sweet it makes your teeth hurt, yet so good you keep on drinking"
         },
         {
             "name" : "Cream Soda",
             "price": 2.99,
-            "imgSource" : "/image/testPicture2.jpg",
+            "imgSource" : "/image/drinkImages/creamSoda.png",
             "description" : "The best of the Crush soda lineup"
         },
         {
             "name" : "Purple Drank",
             "price": 199.99,
-            "imgSource" : "/image/testPicture3.jpg",
+            "imgSource" : "/image/drinkImages/purpleDrank.png",
             "description" : "You know what this is"
         },
         {
             "name" : "Purple Drank + Extra Purple",
             "price": 399.99,
-            "imgSource" : "/image/testPicture4.jpeg",
+            "imgSource" : "/image/drinkImages/extraPurpleDrank.png",
             "description" : "For all my party rockers out there"
         }
     ],
