@@ -349,10 +349,10 @@
             "description" : "A gooey, often pre-portioned, triple chocolate brownie."
         },
         {
-            "name" : "meat lovers",
-            "price": 17.99,
-            "imgSource" : "/image/testPicture2.jpg",
-            "description" : "Seven types of meat on a classic crust"
+            "name" : "Classic Tiramisu",
+            "price": 8.99,
+            "imgSource" : "/image/dessertImages/classicTiramisu.png",
+            "description" : "Espresso-soaked ladyfingers layered with a whipped blend of mascarpone cheese and cocoa."
         },
         {
             "name" : "New York Cheesecake",
@@ -381,39 +381,39 @@
         {
             "name" : "Chocolate Dipping Dough",
             "price": 7.67,
-            "imgSource" : "/image/testPicture3.jpg",
+            "imgSource" : "/image/dessertImages/chocolateDippingDough.png",
             "description" : "Bite-sized pieces of dough for dipping in chocolate sauce."
         },
         {
-            "name" : "Golgoroth",
-            "price": 500.99,
-            "imgSource" : "/image/testPicture4.jpeg",
-            "description" : "Fear won't save you"
-        },
-        {
-            "name" : "pepperoni",
-            "price": 15.99,
-            "imgSource" : "/image/testPicture.jpg",
-            "description" : "Peperoni and cheese on a classic crust"
-        },
-        {
-            "name" : "meat lovers",
-            "price": 17.99,
-            "imgSource" : "/image/testPicture2.jpg",
-            "description" : "Seven types of meat on a classic crust"
-        },
-        {
-            "name" : "hawaian",
+            "name" : "S'mores Dessert Pizza",
             "price": 14.99,
-            "imgSource" : "/image/testPicture3.jpg",
-            "description" : "Ham and cheese with pineapple on a classic crust"
+            "imgSource" : "/image/dessertImages/smoresDessertPizza.png",
+            "description" : "Toasted marshmallows, crushed graham crackers, and chocolate sauce on a sweet crust."
         },
         {
-            "name" : "Golgoroth",
-            "price": 500.99,
-            "imgSource" : "/image/testPicture4.jpeg",
-            "description" : "Fear won't save you"
-        } 
+            "name" : "Molten Lava Cake",
+            "price": 9.49,
+            "imgSource" : "/image/dessertImages/moltenLavaCake.png",
+            "description" : "Rich chocolate cake with a warm, flowing chocolate truffle center."
+        },
+        {
+            "name" : "Giant Skillet Cookie",
+            "price": 10.99,
+            "imgSource" : "/image/dessertImages/giantSkilletCookie.png",
+            "description" : "A massive, warm chocolate chip cookie sliced like a pizza."
+        },
+        {
+            "name" : "Lemon Ricotta Cookies",
+            "price": 5.99,
+            "imgSource" : "/image/dessertImages/lemonRicottaCookies.png",
+            "description" : "Soft, cake-like cookies made with fresh lemon zest and creamy ricotta."
+        },
+        {
+            "name" : "Gelato Cup",
+            "price": 4.50,
+            "imgSource" : "/image/dessertImages/gelatoCup.png",
+            "description" : "Authentic Italian ice cream available in Pistachio, Chocolate, or Strawberry."
+        }
     ]
 }
 
