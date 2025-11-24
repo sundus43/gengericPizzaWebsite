@@ -130,7 +130,7 @@ main{
     }
 }
 
-.sectionContainer a{
+.sectionContainer *{
     background-color: var(--dark-color);
     width: 100%;
     height: 100%;
