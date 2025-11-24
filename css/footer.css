@@ -33,15 +33,14 @@ Filename: footer.css
 
 /*Navigation box styles */
 footer div{
-	background-color: var(--accent-color);
+	background-color: var(--dark-color);
 	min-width: 85px;
 	font-size: 14px;
 }
 
 footer div *{
-	border: 1px solid white;
-	margin: 6px;
-	background-color: var(--light-color);
+	border-top: 1px solid white;
+	margin: 3px;
 	font-size: .7rem;
 	font-style: italic;
 	
