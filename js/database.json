@@ -218,103 +218,103 @@
         }
     ],
 
-"side": [
-    {
-        "name": "Garlic Cheesy Bread",
-        "price": 7.99,
-        "imgSource": "/image/garlicBread.jpg",
-        "description": "Toasted French bread topped with garlic butter and melted mozzarella."
-    },
-    {
-        "name": "Buffalo Wings (1lb)",
-        "price": 14.99,
-        "imgSource": "/image/buffaloWings.jpg",
-        "description": "Crispy bone-in wings tossed in our signature spicy buffalo sauce."
-    },
-    {
-        "name": "Honey BBQ Wings (1lb)",
-        "price": 14.99,
-        "imgSource": "/image/bbqWings.jpg",
-        "description": "Crispy bone-in wings glazed in sweet and smoky BBQ sauce."
-    },
-    {
-        "name": "Caesar Salad",
-        "price": 9.49,
-        "imgSource": "/image/caesarSalad.jpg",
-        "description": "Fresh romaine lettuce, croutons, and parmesan cheese with creamy Caesar dressing."
-    },
-    {
-        "name": "Mozzarella Sticks",
-        "price": 8.99,
-        "imgSource": "/image/mozzaSticks.jpg",
-        "description": "6 breaded cheese sticks fried golden brown, served with marinara dip."
-    },
-    {
-        "name": "Cinnamon Knots",
-        "price": 6.99,
-        "imgSource": "/image/cinnamonKnots.jpg",
-        "description": "Oven-baked dough knots tossed in cinnamon sugar, served with icing."
-    },
-    {
-        "name": "Greek Salad",
-        "price": 10.49,
-        "imgSource": "/image/greekSalad.jpg",
-        "description": "Romaine, feta cheese, kalamata olives, tomatoes, and cucumbers."
-    },
-    {
-        "name": "Jalapeño Poppers",
-        "price": 9.49,
-        "imgSource": "/image/poppers.jpg",
-        "description": "Spicy breaded jalapeños stuffed with rich cream cheese."
-    },
-    {
-        "name": "Boneless Chicken Bites",
-        "price": 11.99,
-        "imgSource": "/image/bonelessBites.jpg",
-        "description": "Tender breaded chicken breast chunks served with your choice of dip."
-    },
-    {
-        "name": "Chocolate Lava Cake",
-        "price": 7.99,
-        "imgSource": "/image/lavaCake.jpg",
-        "description": "Warm individual chocolate cake with a molten fudge center."
-    },
-    {
-        "name": "Seasoned Potato Wedges",
-        "price": 5.99,
-        "imgSource": "/image/wedges.jpg",
-        "description": "Thick-cut potato wedges seasoned with savory herbs and spices."
-    },
-    {
-        "name": "Garden Salad",
-        "price": 8.49,
-        "imgSource": "/image/gardenSalad.jpg",
-        "description": "Mixed greens with tomatoes, cucumbers, onions, and green peppers."
-    },
-    {
-        "name": "Garlic Parmesan Knots",
-        "price": 6.49,
-        "imgSource": "/image/garlicKnots.jpg",
-        "description": "Bite-sized dough knots tossed in olive oil, garlic, and parmesan."
-    },
-    {
-        "name": "Double Fudge Brownie",
-        "price": 3.99,
-        "imgSource": "/image/brownie.jpg",
-        "description": "A rich, dense chocolate brownie loaded with chocolate chips."
-    },
-    {
-        "name": "Onion Rings",
-        "price": 6.99,
-        "imgSource": "/image/onionRings.jpg",
-        "description": "Thick-cut sweet onions breaded and fried to perfection."
-    },
-    {
-        "name": "2L Cola",
-        "price": 3.49,
-        "imgSource": "/image/soda2L.jpg",
-        "description": "A cold 2-liter bottle of refreshing cola."
-    }
+    "side": [
+        {
+            "name": "Garlic Cheesy Bread",
+            "price": 7.99,
+            "imgSource": "/image/sideImages/garlicCheesyBread.png",
+            "description": "Toasted French bread topped with garlic butter and melted mozzarella."
+        },
+        {
+            "name": "Buffalo Wings (1lb)",
+            "price": 14.99,
+            "imgSource": "/image/sideImages/buffaloWings.png",
+            "description": "Crispy bone-in wings tossed in our signature spicy buffalo sauce."
+        },
+        {
+            "name": "Honey BBQ Wings (1lb)",
+            "price": 14.99,
+            "imgSource": "/image/sideImages/honeyBBQWings.png",
+            "description": "Crispy bone-in wings glazed in sweet and smoky BBQ sauce."
+        },
+        {
+            "name": "Caesar Salad",
+            "price": 9.49,
+            "imgSource": "/image/sideImages/caesarSalad.png",
+            "description": "Fresh romaine lettuce, croutons, and parmesan cheese with creamy Caesar dressing."
+        },
+        {
+            "name": "Mozzarella Sticks",
+            "price": 8.99,
+            "imgSource": "/image/sideImages/mozzarellaSticks.png",
+            "description": "6 breaded cheese sticks fried golden brown, served with marinara dip."
+        },
+        {
+            "name": "Crazy Bread",
+            "price": 6.99,
+            "imgSource": "/image/sideImages/crazyBread.png",
+            "description": "A twist on our world famous garlic bread, with added seasoning and marinara dipping sauce."
+        },
+        {
+            "name": "Greek Salad",
+            "price": 10.49,
+            "imgSource": "/image/sideImages/greekSalad.png",
+            "description": "Romaine, feta cheese, kalamata olives, tomatoes, and cucumbers."
+        },
+        {
+            "name": "Jalapeño Poppers",
+            "price": 9.49,
+            "imgSource": "/image/sideImages/jalapenoPoppers.png",
+            "description": "Spicy breaded jalapeños stuffed with rich cream cheese."
+        },
+        {
+            "name": "Boneless Chicken Bites",
+            "price": 11.99,
+            "imgSource": "/image/sideImages/chickenBites.png",
+            "description": "Tender breaded chicken breast chunks served with your choice of dip."
+        },
+        {
+            "name": "Mac and Cheese Bites",
+            "price": 7.99,
+            "imgSource": "/image/sideImages/macAndCheeseBites.png",
+            "description": "Warm and gooey mac and cheese bites with a side of marinara sauce."
+        },
+        {
+            "name": "Seasoned Potato Wedges",
+            "price": 5.99,
+            "imgSource": "/image/sideImages/potatoWedges.png",
+            "description": "Thick-cut potato wedges seasoned with savory herbs and spices."
+        },
+        {
+            "name": "Garden Salad",
+            "price": 8.49,
+            "imgSource": "/image/sideImages/gardenSalad.png",
+            "description": "Mixed greens with tomatoes, cucumbers, onions, and green peppers."
+        },
+        {
+            "name": "Garlic Parmesan Knots",
+            "price": 6.49,
+            "imgSource": "/image/sideImages/parmKnots.png",
+            "description": "Bite-sized dough knots tossed in olive oil, garlic, and parmesan."
+        },
+        {
+            "name": "French Fries",
+            "price": 3.99,
+            "imgSource": "/image/sideImages/frenchFries.png",
+            "description": "Light and fluffy french fries, served with the finest ketchup in the land."
+        },
+        {
+            "name": "Onion Rings",
+            "price": 6.99,
+            "imgSource": "/image/sideImages/onionRings.png",
+            "description": "Thick-cut sweet onions breaded and fried to perfection."
+        },
+        {
+            "name": "Soup of the day",
+            "price": 3.49,
+            "imgSource": "/image/sideImages/soupOTD.png",
+            "description": "A small bowl of our current soup of the day, served with crazy bread."
+        }
     ],
 
     "dessert":[
