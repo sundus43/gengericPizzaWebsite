@@ -109,6 +109,11 @@ Description: This stylesheet defines the layout and styling for the shopping car
 
             /* Advertisement */
             .advertisement {
+                background-image: url('../image/advertisment.png');
+                background-size: 100% 100%;; 
+                background-position: center; 
+                background-repeat: no-repeat;
+                min-height: 250px;
                 background-color: #f0f8ff;
                 color: black;
                 display: grid;
