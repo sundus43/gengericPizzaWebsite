@@ -33,61 +33,61 @@
         {
             "name": "Supreme Veggie",
             "price": 69.69,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/supremeVeggie.png",
             "description": "Mushrooms, green peppers, onions, black olives, and tomatoes"
         },
         {
             "name": "Pesto Margherita",
             "price": 16.99,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/pestoMargherita.png",
             "description": "Fresh mozzarella, basil, tomatoes, and a light pesto drizzle"
         },
         {
             "name": "Spicy Italian Sausage",
             "price": 18.69,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/italianSausage.png",
             "description": "Spicy Italian sausage, roasted red peppers, and parmesan"
         },
         {
             "name": "Chicken Alfredo",
             "price": 19.99,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/chickenAlfredo.png",
             "description": "Grilled chicken, spinach, and garlic on a creamy Alfredo sauce base"
         },
         {
             "name": "The Works",
             "price": 20.99,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/theWorks.png",
             "description": "Every topping: pepperoni, sausage, peppers, onions, and mushrooms"
         },
         {
             "name": "Buffalo Chicken",
             "price": 18.99,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/buffaloChicken.png",
             "description": "Tender chicken tossed in spicy buffalo sauce with mozzarella"
         },
         {
             "name": "Mediterranean Lamb",
             "price": 21.99,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/mediterraneanLamb.png",
             "description": "Seasoned ground lamb, feta cheese, and sun-dried tomatoes"
         },
         {
             "name": "Philly Steak & Cheese",
             "price": 19.99,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/supremeVeggie.png",
             "description": "Shaved steak, sautéed onions, and peppers with a cheese sauce base"
         },
         {
             "name": "Garlic Shrimp",
             "price": 22.99,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/garlicShrimp.png",
             "description": "Succulent garlic shrimp and fresh parsley on a white garlic sauce base"
         },
         {
             "name": "Taco Supreme",
             "price": 17.69,
-            "imgSource": "/image/testPicture.jpg",
+            "imgSource": "/image/PizzaImages/tacoSupreme.png",
             "description": "Seasoned beef, lettuce, tomato, and crushed corn chips"
         },
         {
@@ -123,197 +123,197 @@
         {
             "name" : "BIG Cola",
             "price": 2.99,
-            "imgSource" : "/image/testPicture.jpg",
+            "imgSource" : "/image/drinkImages/bigCola.png",
             "description" : "Classic offbrand Coca-Cola "
         },
         {
             "name" : "Bepsi",
             "price": 2.99,
-            "imgSource" : "/image/testPicture2.jpg",
+            "imgSource" : "/image/drinkImages/bepsiCola.png",
             "description" : "Classic offbrand Pepsi"
         },
         {
             "name" : "Diet Sprite",
             "price": 2.99,
-            "imgSource" : "/image/testPicture3.jpg",
+            "imgSource" : "/image/drinkImages/dietSprite.png",
             "description" : "Zero Calorie Sprite"
         },
         {
             "name" : "Mr. Pibb",
             "price": 2.99,
-            "imgSource" : "/image/testPicture4.jpeg",
+            "imgSource" : "/image/drinkImages/mrPibb.png",
             "description" : "The better version of Dr. Pepper"
         },
         {
             "name" : "Dr. Thunder",
             "price": 1.99,
-            "imgSource" : "/image/testPicture.jpg",
+            "imgSource" : "/image/drinkImages/drThunder.png",
             "description" : "The worse version of Mr. Pibb"
         },
         {
             "name" : "7 Up",
             "price": 7.83,
-            "imgSource" : "/image/testPicture2.jpg",
+            "imgSource" : "/image/drinkImages/7up.png",
             "description" : "Classic grandparent's fridge find"
         },
         {
             "name" : "Sprint",
             "price": 2.99,
-            "imgSource" : "/image/testPicture3.jpg",
+            "imgSource" : "/image/drinkImages/sprintSoda.png",
             "description" : "Will have you sprinting around the room"
         },
         {
             "name" : "Cherry Cola",
             "price": 3.99,
-            "imgSource" : "/image/testPicture4.jpeg",
+            "imgSource" : "/image/drinkImages/cherryCola.png",
             "description" : "Classic cola with a cherry twist"
         },
         {
             "name" : "Fountain Mist",
             "price": 1.99,
-            "imgSource" : "/image/testPicture.jpg",
+            "imgSource" : "/image/drinkImages/fountainMist.png",
             "description" : "Ripoff Mountain Dew never tasted so good"
         },
         {
             "name" : "Mountain Lightning",
             "price": 1.99,
-            "imgSource" : "/image/testPicture2.jpg",
+            "imgSource" : "/image/drinkImages/mountainLightning.png",
             "description" : "Walmart brand Mountain Dew"
         },
         {
             "name" : "Hillbilly Holler",
             "price": 1.99,
-            "imgSource" : "/image/testPicture3.jpg",
+            "imgSource" : "/image/drinkImages/hillbillyHoller.png",
             "description" : "Yes this is a real soda brand"
         },
         {
             "name" : "Dr. Dynamite",
             "price": 1.99,
-            "imgSource" : "/image/testPicture4.jpeg",
+            "imgSource" : "/image/drinkImages/drDynamite.png",
             "description" : "Even worse version of Dr. Pibb"
         },
         {
             "name" : "Orange Crush",
             "price": 2.99,
-            "imgSource" : "/image/testPicture.jpg",
+            "imgSource" : "/image/drinkImages/orangeCrush.png",
             "description" : "So sweet it makes your teeth hurt, yet so good you keep on drinking"
         },
         {
             "name" : "Cream Soda",
             "price": 2.99,
-            "imgSource" : "/image/testPicture2.jpg",
+            "imgSource" : "/image/drinkImages/creamSoda.png",
             "description" : "The best of the Crush soda lineup"
         },
         {
             "name" : "Purple Drank",
             "price": 199.99,
-            "imgSource" : "/image/testPicture3.jpg",
+            "imgSource" : "/image/drinkImages/purpleDrank.png",
             "description" : "You know what this is"
         },
         {
             "name" : "Purple Drank + Extra Purple",
             "price": 399.99,
-            "imgSource" : "/image/testPicture4.jpeg",
+            "imgSource" : "/image/drinkImages/extraPurpleDrank.png",
             "description" : "For all my party rockers out there"
         }
     ],
 
-    "side":[
-         {
-            "name" : "Wings",
-            "price": 15.99,
-            "imgSource" : "/image/testPicture.jpg",
-            "description" : "Classic"
+    "side": [
+        {
+            "name": "Garlic Cheesy Bread",
+            "price": 7.99,
+            "imgSource": "/image/sideImages/garlicCheesyBread.png",
+            "description": "Toasted French bread topped with garlic butter and melted mozzarella."
         },
         {
-            "name" : "meat lovers",
-            "price": 17.99,
-            "imgSource" : "/image/testPicture2.jpg",
-            "description" : "Seven types of meat on a classic crust"
-        },
-        {
-            "name" : "hawaian",
+            "name": "Buffalo Wings (1lb)",
             "price": 14.99,
-            "imgSource" : "/image/testPicture3.jpg",
-            "description" : "Ham and cheese with pineapple on a classic crust"
+            "imgSource": "/image/sideImages/buffaloWings.png",
+            "description": "Crispy bone-in wings tossed in our signature spicy buffalo sauce."
         },
         {
-            "name" : "Golgoroth",
-            "price": 500.99,
-            "imgSource" : "/image/testPicture4.jpeg",
-            "description" : "Fear won't save you"
-        },
-        {
-            "name" : "pepperoni",
-            "price": 15.99,
-            "imgSource" : "/image/testPicture.jpg",
-            "description" : "Peperoni and cheese on a classic crust"
-        },
-        {
-            "name" : "meat lovers",
-            "price": 17.99,
-            "imgSource" : "/image/testPicture2.jpg",
-            "description" : "Seven types of meat on a classic crust"
-        },
-        {
-            "name" : "hawaian",
+            "name": "Honey BBQ Wings (1lb)",
             "price": 14.99,
-            "imgSource" : "/image/testPicture3.jpg",
-            "description" : "Ham and cheese with pineapple on a classic crust"
+            "imgSource": "/image/sideImages/honeyBBQWings.png",
+            "description": "Crispy bone-in wings glazed in sweet and smoky BBQ sauce."
         },
         {
-            "name" : "Golgoroth",
-            "price": 500.99,
-            "imgSource" : "/image/testPicture4.jpeg",
-            "description" : "Fear won't save you"
+            "name": "Caesar Salad",
+            "price": 9.49,
+            "imgSource": "/image/sideImages/caesarSalad.png",
+            "description": "Fresh romaine lettuce, croutons, and parmesan cheese with creamy Caesar dressing."
         },
         {
-            "name" : "pepperoni",
-            "price": 15.99,
-            "imgSource" : "/image/testPicture.jpg",
-            "description" : "Peperoni and cheese on a classic crust"
+            "name": "Mozzarella Sticks",
+            "price": 8.99,
+            "imgSource": "/image/sideImages/mozzarellaSticks.png",
+            "description": "6 breaded cheese sticks fried golden brown, served with marinara dip."
         },
         {
-            "name" : "meat lovers",
-            "price": 17.99,
-            "imgSource" : "/image/testPicture2.jpg",
-            "description" : "Seven types of meat on a classic crust"
+            "name": "Crazy Bread",
+            "price": 6.99,
+            "imgSource": "/image/sideImages/crazyBread.png",
+            "description": "A twist on our world famous garlic bread, with added seasoning and marinara dipping sauce."
         },
         {
-            "name" : "hawaian",
-            "price": 14.99,
-            "imgSource" : "/image/testPicture3.jpg",
-            "description" : "Ham and cheese with pineapple on a classic crust"
+            "name": "Greek Salad",
+            "price": 10.49,
+            "imgSource": "/image/sideImages/greekSalad.png",
+            "description": "Romaine, feta cheese, kalamata olives, tomatoes, and cucumbers."
         },
         {
-            "name" : "Golgoroth",
-            "price": 500.99,
-            "imgSource" : "/image/testPicture4.jpeg",
-            "description" : "Fear won't save you"
+            "name": "Jalapeño Poppers",
+            "price": 9.49,
+            "imgSource": "/image/sideImages/jalapenoPoppers.png",
+            "description": "Spicy breaded jalapeños stuffed with rich cream cheese."
         },
         {
-            "name" : "pepperoni",
-            "price": 15.99,
-            "imgSource" : "/image/testPicture.jpg",
-            "description" : "Peperoni and cheese on a classic crust"
+            "name": "Boneless Chicken Bites",
+            "price": 11.99,
+            "imgSource": "/image/sideImages/chickenBites.png",
+            "description": "Tender breaded chicken breast chunks served with your choice of dip."
         },
         {
-            "name" : "meat lovers",
-            "price": 17.99,
-            "imgSource" : "/image/testPicture2.jpg",
-            "description" : "Seven types of meat on a classic crust"
+            "name": "Mac and Cheese Bites",
+            "price": 7.99,
+            "imgSource": "/image/sideImages/macAndCheeseBites.png",
+            "description": "Warm and gooey mac and cheese bites with a side of marinara sauce."
         },
         {
-            "name" : "hawaian",
-            "price": 14.99,
-            "imgSource" : "/image/testPicture3.jpg",
-            "description" : "Ham and cheese with pineapple on a classic crust"
+            "name": "Seasoned Potato Wedges",
+            "price": 5.99,
+            "imgSource": "/image/sideImages/potatoWedges.png",
+            "description": "Thick-cut potato wedges seasoned with savory herbs and spices."
         },
         {
-            "name" : "Golgoroth",
-            "price": 500.99,
-            "imgSource" : "/image/testPicture4.jpeg",
-            "description" : "Fear won't save you"
+            "name": "Garden Salad",
+            "price": 8.49,
+            "imgSource": "/image/sideImages/gardenSalad.png",
+            "description": "Mixed greens with tomatoes, cucumbers, onions, and green peppers."
+        },
+        {
+            "name": "Garlic Parmesan Knots",
+            "price": 6.49,
+            "imgSource": "/image/sideImages/parmKnots.png",
+            "description": "Bite-sized dough knots tossed in olive oil, garlic, and parmesan."
+        },
+        {
+            "name": "French Fries",
+            "price": 3.99,
+            "imgSource": "/image/sideImages/frenchFries.png",
+            "description": "Light and fluffy french fries, served with the finest ketchup in the land."
+        },
+        {
+            "name": "Onion Rings",
+            "price": 6.99,
+            "imgSource": "/image/sideImages/onionRings.png",
+            "description": "Thick-cut sweet onions breaded and fried to perfection."
+        },
+        {
+            "name": "Soup of the day",
+            "price": 3.49,
+            "imgSource": "/image/sideImages/soupOTD.png",
+            "description": "A small bowl of our current soup of the day, served with crazy bread."
         }
     ],
 
@@ -349,10 +349,10 @@
             "description" : "A gooey, often pre-portioned, triple chocolate brownie."
         },
         {
-            "name" : "meat lovers",
-            "price": 17.99,
-            "imgSource" : "/image/testPicture2.jpg",
-            "description" : "Seven types of meat on a classic crust"
+            "name" : "Classic Tiramisu",
+            "price": 8.99,
+            "imgSource" : "/image/dessertImages/classicTiramisu.png",
+            "description" : "Espresso-soaked ladyfingers layered with a whipped blend of mascarpone cheese and cocoa."
         },
         {
             "name" : "New York Cheesecake",
@@ -381,39 +381,39 @@
         {
             "name" : "Chocolate Dipping Dough",
             "price": 7.67,
-            "imgSource" : "/image/testPicture3.jpg",
+            "imgSource" : "/image/dessertImages/chocolateDippingDough.png",
             "description" : "Bite-sized pieces of dough for dipping in chocolate sauce."
         },
         {
-            "name" : "Golgoroth",
-            "price": 500.99,
-            "imgSource" : "/image/testPicture4.jpeg",
-            "description" : "Fear won't save you"
-        },
-        {
-            "name" : "pepperoni",
-            "price": 15.99,
-            "imgSource" : "/image/testPicture.jpg",
-            "description" : "Peperoni and cheese on a classic crust"
-        },
-        {
-            "name" : "meat lovers",
-            "price": 17.99,
-            "imgSource" : "/image/testPicture2.jpg",
-            "description" : "Seven types of meat on a classic crust"
-        },
-        {
-            "name" : "hawaian",
+            "name" : "S'mores Dessert Pizza",
             "price": 14.99,
-            "imgSource" : "/image/testPicture3.jpg",
-            "description" : "Ham and cheese with pineapple on a classic crust"
+            "imgSource" : "/image/dessertImages/smoresDessertPizza.png",
+            "description" : "Toasted marshmallows, crushed graham crackers, and chocolate sauce on a sweet crust."
         },
         {
-            "name" : "Golgoroth",
-            "price": 500.99,
-            "imgSource" : "/image/testPicture4.jpeg",
-            "description" : "Fear won't save you"
-        } 
+            "name" : "Molten Lava Cake",
+            "price": 9.49,
+            "imgSource" : "/image/dessertImages/moltenLavaCake.png",
+            "description" : "Rich chocolate cake with a warm, flowing chocolate truffle center."
+        },
+        {
+            "name" : "Giant Skillet Cookie",
+            "price": 10.99,
+            "imgSource" : "/image/dessertImages/giantSkilletCookie.png",
+            "description" : "A massive, warm chocolate chip cookie sliced like a pizza."
+        },
+        {
+            "name" : "Lemon Ricotta Cookies",
+            "price": 5.99,
+            "imgSource" : "/image/dessertImages/lemonRicottaCookies.png",
+            "description" : "Soft, cake-like cookies made with fresh lemon zest and creamy ricotta."
+        },
+        {
+            "name" : "Gelato Cup",
+            "price": 4.50,
+            "imgSource" : "/image/dessertImages/gelatoCup.png",
+            "description" : "Authentic Italian ice cream available in Pistachio, Chocolate, or Strawberry."
+        }
     ]
 }
 
