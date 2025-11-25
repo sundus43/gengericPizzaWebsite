@@ -78,7 +78,7 @@ fetch("/js/database.json")
         }, 50);
 
       });
-        target[itemIndex].appendChild(newHomeItem);
+        target[itemIndex].appendChild(newHomeItem); 
       }
     }
 
