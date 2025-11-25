@@ -126,5 +126,5 @@ document.addEventListener('DOMContentLoaded', () => {
 // Pay Button 
 document.addEventListener('DOMContentLoaded', () => {
     const payButton = document.querySelector(".cart-pay");
-    payButton.addEventListener("click", () => alert("Payment Successful!"));
+    payButton.addEventListener("click", () => alert("Payment approved. Surprise! There is no pizza. Enjoy existential hunger."));
 });
