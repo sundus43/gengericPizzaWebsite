@@ -110,9 +110,7 @@ fetch("/js/database.json")
         setTimeout(() => {
           topContainer.style.backgroundColor = 'var(--accent-translucent)';
         }, 50);
-
-        data.cart.push(newCartItem);
-        console.log(data.cart);
+        
         });
 
 
