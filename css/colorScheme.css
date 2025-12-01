@@ -8,11 +8,11 @@ Filename: colorScheme.css
 
 */
 :root{
-	--dark-color: rgb(20, 20, 20);
-	--light-color: rgb(36, 36, 36);
-	--accent-color: rgb(227, 8, 0);
+	--dark-color: rgba(20, 20, 20);
+	--light-color: rgba(36, 36, 36);
+	--accent-color: rgb(209, 41, 41);
 
 	--dark-translucent: rgba(20, 20, 20, 0.85);
 	--light-translucent: rgba(36, 36, 36, 0.85);
-	--accent-translucent: rgba(227, 8, 0, 0.85);
+	--accent-translucent: rgb(122, 149, 67, 0.85);
 }
