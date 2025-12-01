@@ -17,33 +17,32 @@ Filename: footer.css
 }
 
 .footerContainer{
-
 	text-align: center;
+	place-items: center;
 	color: white;
 	width: 80vw;
 	height: 100px;
 	margin: auto;
-	background-color: var(--dark-color);
+	background-color: var(--accent-color);
 	display: grid;
-	grid-template-columns: 1fr 1fr 1fr 1fr;
-	grid-template-rows: 1fr;
+	grid-template-columns: 1fr 1fr 1fr;
+	grid-template-rows: 1fr 1fr;
 	grid-template-areas: 
-	"foot0 foot1 foot2 foot3";
+	"foot0 foot1 foot2"
+	"cite cite cite";
 }
 
 /*Navigation box styles */
-footer div{
-	background-color: var(--dark-color);
-	min-width: 85px;
-	font-size: 14px;
+footer a{
+	width: 50px;
+	height: 50px;
+	margin-top: 15px;
 }
 
-footer div *{
-	border-top: 1px solid white;
-	margin: 3px;
-	font-size: .7rem;
-	font-style: italic;
-	
+footer img{
+	border-radius: 50%;
+	width: 50px;
+	height: 50px;
 }
 
 .foot0{ 
@@ -55,8 +54,10 @@ footer div *{
 .foot2{ 
 	grid-area: foot2; 
 }
-.foot3{ 
-	grid-area: foot3; 
+.cite{
+	grid-area: cite;
+	font-size: 0.75rem;
+	margin-top: 5px;
 }
 
 .fillSpace{
