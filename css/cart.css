@@ -41,6 +41,7 @@ Description: This stylesheet defines the layout and styling for the shopping car
                 grid-template-columns: 1fr;
                 grid-template-rows: 1fr auto; 
                 border: 1px solid lightgray; 
+                position: relative;
             }
 
             /* Container for cart items */
@@ -87,6 +88,22 @@ Description: This stylesheet defines the layout and styling for the shopping car
                 height: 100%; 
                 object-fit: cover; 
                 display: block; 
+            }
+
+            .clear-cart-btn {
+                position: absolute;
+                top: 0px;
+                right: 3px;
+                background: none;
+                border: none;
+                color: red;
+                font-size: 16px;
+                cursor: pointer;
+                z-index: 10;
+            }
+
+            .clear-cart-btn:hover {
+                color: darkred;
             }
 
             /* Total */
