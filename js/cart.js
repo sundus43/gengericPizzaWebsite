@@ -123,8 +123,24 @@ document.addEventListener('DOMContentLoaded', () => {
         });
 });
 
+document.addEventListener("DOMContentLoaded", function () {
+    const clearBtn = document.getElementById("clearCartBtn");
+
+    if (clearBtn) {
+        clearBtn.addEventListener("click", function () {
+            localStorage.removeItem("shoppingCart");
+            location.reload();
+        });
+    }
+});
+
 // Pay Button 
-document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener('DOMContentLoaded', function() {
     const payButton = document.querySelector(".cart-pay");
-    payButton.addEventListener("click", () => alert("Payment approved. Surprise! There is no pizza. Enjoy existential hunger."));
+    payButton.addEventListener("click", () => { alert("Payment approved. Surprise! There is no pizza. Enjoy existential hunger.");
+
+    // Clear all items from the cart
+    localStorage.removeItem("shoppingCart");
+    location.reload();
+    });
 });
