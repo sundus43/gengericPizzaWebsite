@@ -8,7 +8,7 @@ Description: This script instantiates objects from our json database
 and displays them on the html pages depending on which page the user is viewing 
              
 */
-fetch("/js/database.json")
+fetch("../js/database.json")
   .then(response => {
     if (!response.ok) {
       throw new Error(`HTTP error! Status: ${response.status}`);

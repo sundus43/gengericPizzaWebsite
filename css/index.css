@@ -59,7 +59,7 @@ main{
 }
 
 .featureBanner{
-    background-image: url("/image/pizzaPromotional.jpg");
+    background-image: url("../image/pizzaPromotional.jpg");
     grid-area: featureBanner;
     background-repeat: no-repeat;
     background-size: cover;
